@@ -14,6 +14,7 @@
 .learn-stats { margin-top: 1.5rem; font-family: var(--font-mono); font-size: var(--text-xs); color: var(--muted); }
 .learn-stats a { color: var(--accent); text-decoration: none; }
 .learn-stats a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.learn-device-note { margin-top: .6rem; max-width: 62ch; font-size: var(--text-sm); color: var(--muted); }
 
 .learn-controls {
   position: sticky; top: 64px; z-index: 40;

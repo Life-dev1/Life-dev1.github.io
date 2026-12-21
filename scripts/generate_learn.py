@@ -244,6 +244,7 @@ def main():
         <h1>Knowledge, <em>one card at a time.</em></h1>
         <p class="lede">I built this to learn something worthwhile every day — not trivia, but ideas worth knowing, with the mechanism, why it matters, and the source. New cards land every morning. Scroll, tap “Got it”, and the next one is waiting.</p>
         <p class="learn-stats">{len(cards)} cards · Updated {pretty_date(updated)} · <a href="/learn/feed.xml">RSS</a> · <a href="/reviews/">Reviews deep dives</a> · <a href="https://www.instagram.com/reviewer.inc/" rel="noopener noreferrer">@reviewer.inc</a></p>
+        <p class="learn-device-note">Your progress is yours: Save and “Got it” are stored only in this browser on this device — no account, and nothing syncs to anyone else.</p>
       </div>
     </section>
     <section class="learn-controls" aria-label="Card filters">
