@@ -25,7 +25,8 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="/" aria-label="Yusan Wong, home">Yusan Wong</a>
-      <nav aria-label="Primary">
+      <button class="menu-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+      <nav aria-label="Primary" id="primary-nav">
         <a href="#work">Work</a>
         <a href="#background">Background</a>
         <a href="/research-notebook/">Notebook</a>
@@ -148,6 +149,11 @@
       <span class="mono">yusan.me</span>
     </div>
   </footer>
+  <script>
+    const btn=document.querySelector('.menu-btn'),nav=document.getElementById('primary-nav');
+    btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',open);btn.textContent=open?'✕':'☰';});
+    nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
+  </script>
   <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>
