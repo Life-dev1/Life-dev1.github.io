@@ -160,8 +160,7 @@ nav a:hover { color: var(--ink); }
 }
 @media (max-width: 640px) {
   .menu-btn { display: block; }
-  .site-header { position: relative; }
-  nav { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: .5rem 1.25rem 1rem; z-index: 10; }
+  nav { display: none; position: fixed; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: .5rem 1.25rem 1rem; z-index: 10; }
   nav.open { display: flex; }
   nav a { font-size: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); color: var(--ink); }
   nav a:last-child { border-bottom: none; }
