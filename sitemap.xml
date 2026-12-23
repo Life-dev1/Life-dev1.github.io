@@ -1,18 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yusan.me/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/reviews/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/research-notebook/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/learn/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://yusan.me/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/reviews/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/research-notebook/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/2026-12-23/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://yusan.me/learn/2026-12-22/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://yusan.me/learn/2026-12-21/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://yusan.me/learn/2026-12-20/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://yusan.me/learn/2026-12-19/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://yusan.me/learn/2026-12-18/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://yusan.me/learn/technology/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/learn/medicine/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/learn/healthcare/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yusan.me/learn/science/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://yusan.me/learn/technology/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/medicine/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/healthcare/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/science/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/a-nuclear-electric-starship-concept-could-return-enceladus-samples-85/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/crispr-was-used-to-design-a-treatment-for-one-infant-in-six-months-86/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/exercise-studies-differ-in-whether-they-can-show-cause-and-effect-87/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/a-fourth-power-law-links-a-planets-temperature-to-radiated-power-88/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/nasas-niac-programme-funds-far-fetched-ideas-in-stages-89/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/a-short-guide-rna-and-a-pam-signal-tell-cas-where-to-act-90/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/the-two-blood-pressure-numbers-measure-different-moments-91/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/only-genetic-variation-can-be-passed-on-for-selection-to-act-on-92/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/tokenizers-chop-text-into-pieces-before-a-model-reads-it-93/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/gene-editing-is-expanding-beyond-simply-knocking-genes-out-94/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/aerobic-exercise-stimulates-bdnf-a-brain-growth-factor-95/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yusan.me/learn/cards/human-added-gases-strengthen-the-natural-greenhouse-effect-96/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://yusan.me/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://yusan.me/learn/cards/aging-research-now-targets-12-hallmarks-not-just-diseases-74/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://yusan.me/learn/cards/low-carbohydrate-diets-cut-weight-with-a-fat-mass-caveat-75/</loc><lastmod>2026-12-22</lastmod></url>
