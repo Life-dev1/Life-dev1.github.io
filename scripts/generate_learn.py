@@ -12,6 +12,7 @@ this script regenerates:
   sitemap.xml, robots.txt          site discovery files
 """
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -85,6 +86,9 @@ def load_cards(root):
     return cards
 
 
+ASSET_V = "1"  # set in main() from learn.css/learn.js content hash
+
+
 def head(title, description, canonical, og_type="website", extra=""):
     return f"""<!doctype html>
 <html lang="en">
@@ -106,7 +110,7 @@ def head(title, description, canonical, og_type="website", extra=""):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v={ASSET_V}" />
   {extra}
 </head>
 """
@@ -145,10 +149,10 @@ def footer():
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=__ASSET_V__" defer></script>
 </body>
 </html>
-"""
+""".replace("__ASSET_V__", ASSET_V)
 
 
 def card_html(card, heading="h2", actions=True, flip=False):
@@ -223,6 +227,13 @@ def main():
     ap.add_argument("--root", default=".", help="site root containing learn/cards.json")
     args = ap.parse_args()
     root = Path(args.root).resolve()
+    global ASSET_V
+    h = hashlib.md5()
+    for name in ("learn.css", "learn.js"):
+        p = root / "learn" / name
+        if p.exists():
+            h.update(p.read_bytes())
+    ASSET_V = h.hexdigest()[:8]
     cards = load_cards(root)
     if not cards:
         raise SystemExit("no cards")

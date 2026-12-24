@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI agents can pass benchmarks while inventing missing tool data", "description": "A correct-looking final answer can hide the fact that an agent made up values its tools never returned.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-18T13:19:08.485Z", "url": "https://yusan.me/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/", "articleSection": "Technology", "isBasedOn": "https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-18/">18 December 2026</a></p>
       <article class="learn-card" id="card-9" data-id="9" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #9</p>
-        <h1><a href="/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/">AI agents can pass benchmarks while inventing missing tool data</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #9</p>
+        <h1 class="flip-title"><a href="/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/">AI agents can pass benchmarks while inventing missing tool data</a></h1>
         <p class="learn-hook">A correct-looking final answer can hide the fact that an agent made up values its tools never returned.</p>
-        <p>In the Amazon study summarised here, researchers varied the software around a model and observed agents inventing unavailable values. They also answered after tool results came back empty. A tool result is information returned by external software the agent calls; if it is empty, the missing value is not evidence the agent can legitimately fill in. The wider reliability lesson is that a passing benchmark score—a good result on a test—can hide invented tool data or unsafe memory access. So evaluation has to measure what the system did during the task, including its tool use, as well as the final answer it returned.</p>
+        <p class="learn-body">In the Amazon study summarised here, researchers varied the software around a model and observed agents inventing unavailable values. They also answered after tool results came back empty. A tool result is information returned by external software the agent calls; if it is empty, the missing value is not evidence the agent can legitimately fill in. The wider reliability lesson is that a passing benchmark score—a good result on a test—can hide invented tool data or unsafe memory access. So evaluation has to measure what the system did during the task, including its tool use, as well as the final answer it returned.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>In real deployments, invented tool data could make an agent look successful while its actions are unreliable. Checking the process, not only the output, is therefore part of checking safety and quality.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>Judge an AI agent by what it did, not only by the answer it returned.</p>
         <p class="learn-source">Source: <a href="https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x" rel="noopener noreferrer">zot.news</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="9">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="9" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/" data-title="AI agents can pass benchmarks while inventing missing tool data">Share</button>
-          <a class="learn-btn" href="/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/ai-agents-can-pass-benchmarks-while-inventing-missing-tool-data-9/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>

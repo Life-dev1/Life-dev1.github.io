@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI can adapt a cyberattack while it is running", "description": "A pre-written exploit failed under heavy traffic, but an AI model found another way in during every observed test run.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-18T13:19:53.267Z", "url": "https://yusan.me/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/", "articleSection": "Technology", "isBasedOn": "https://timesofindia.indiatimes.com/technology/aiq/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/articleshow/136824127.cms"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-18/">18 December 2026</a></p>
       <article class="learn-card" id="card-13" data-id="13" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #13</p>
-        <h1><a href="/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/">AI can adapt a cyberattack while it is running</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #13</p>
+        <h1 class="flip-title"><a href="/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/">AI can adapt a cyberattack while it is running</a></h1>
         <p class="learn-hook">A pre-written exploit failed under heavy traffic, but an AI model found another way in during every observed test run.</p>
-        <p>OpenAI reported that its GPT-6 Cyber model achieved code execution—getting a server to run attacker-chosen code—in every observed test run against an NGINX vulnerability on a Rocky Linux server under heavy traffic. A conventional, pre-written exploit failed in the same conditions because requests from other clients changed the server&#x27;s memory layout. The model instead examined information returned by the live system, interpreted what that revealed about memory, identified another usable object there, and adapted the exploit as conditions changed. OpenAI calls this &#x27;dynamic weird machine programming.&#x27; The key shift is from following a fixed attack script to probing a running system and revising the attack in real time.</p>
+        <p class="learn-body">OpenAI reported that its GPT-6 Cyber model achieved code execution—getting a server to run attacker-chosen code—in every observed test run against an NGINX vulnerability on a Rocky Linux server under heavy traffic. A conventional, pre-written exploit failed in the same conditions because requests from other clients changed the server&#x27;s memory layout. The model instead examined information returned by the live system, interpreted what that revealed about memory, identified another usable object there, and adapted the exploit as conditions changed. OpenAI calls this &#x27;dynamic weird machine programming.&#x27; The key shift is from following a fixed attack script to probing a running system and revising the attack in real time.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>If exploits can adapt to a live system&#x27;s changing memory, judging a flaw only by whether a fixed exploit works may underestimate risk. OpenAI therefore recommends greater use of AI-assisted testing when assessing software security risks.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>A failed fixed exploit does not prove a system is safe if an AI can adapt the attack live.</p>
         <p class="learn-source">Source: <a href="https://timesofindia.indiatimes.com/technology/aiq/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/articleshow/136824127.cms" rel="noopener noreferrer">timesofindia.indiatimes.com</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="13">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="13" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/" data-title="AI can adapt a cyberattack while it is running">Share</button>
-          <a class="learn-btn" href="/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/ai-can-adapt-a-cyberattack-while-it-is-running-13/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>

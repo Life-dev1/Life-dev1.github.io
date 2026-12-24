@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stored AI context cut 12-fold in a 9-billion-parameter model", "description": "On a 262,000-token input, researchers stored far less context and still slightly beat a full-memory baseline in a separate benchmark.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-18T13:19:53.267Z", "url": "https://yusan.me/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/", "articleSection": "Technology", "isBasedOn": "https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-18/">18 December 2026</a></p>
       <article class="learn-card" id="card-21" data-id="21" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #21</p>
-        <h1><a href="/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/">Stored AI context cut 12-fold in a 9-billion-parameter model</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-18/">18 December 2026</a> · #21</p>
+        <h1 class="flip-title"><a href="/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/">Stored AI context cut 12-fold in a 9-billion-parameter model</a></h1>
         <p class="learn-hook">On a 262,000-token input, researchers stored far less context and still slightly beat a full-memory baseline in a separate benchmark.</p>
-        <p>Hong Kong Metropolitan University and Huawei report cutting stored context by 12 times on a 262,000-token input in a frozen 9-billion-parameter model. Tokens are the chunks of text a language model processes, and context is the input information it keeps available while working. A frozen model is one whose underlying parameters are not being retrained for the adaptation. The adapted model also slightly beat the full-memory baseline in a separate long-context benchmark. That matters because the comparison was not simply storing less and accepting worse results: in the reported benchmark, the leaner stored context performed at least as well as keeping full memory.</p>
+        <p class="learn-body">Hong Kong Metropolitan University and Huawei report cutting stored context by 12 times on a 262,000-token input in a frozen 9-billion-parameter model. Tokens are the chunks of text a language model processes, and context is the input information it keeps available while working. A frozen model is one whose underlying parameters are not being retrained for the adaptation. The adapted model also slightly beat the full-memory baseline in a separate long-context benchmark. That matters because the comparison was not simply storing less and accepting worse results: in the reported benchmark, the leaner stored context performed at least as well as keeping full memory.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>Long inputs are useful only if systems can retain their context efficiently. A 12-fold cut in stored context, without a reported benchmark loss, points to a way to handle very long inputs with less memory.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>The model kept one-twelfth as much stored context on a 262,000-token input and still edged past the full-memory baseline elsewhere.</p>
         <p class="learn-source">Source: <a href="https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x" rel="noopener noreferrer">zot.news</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="21">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="21" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/" data-title="Stored AI context cut 12-fold in a 9-billion-parameter model">Share</button>
-          <a class="learn-btn" href="/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/stored-ai-context-cut-12-fold-in-a-9-billion-parameter-model-21/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>

@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Large language models are built on predicting the next token", "description": "Answering, coding and acting as an agent all grow from one trained skill: guessing what text comes next.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-19T03:08:06.940Z", "url": "https://yusan.me/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/", "articleSection": "Technology", "isBasedOn": "https://www.cita.ac/blog/how-large-language-models-work/"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-19/">19 December 2026</a></p>
       <article class="learn-card" id="card-37" data-id="37" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-19/">19 December 2026</a> · #37</p>
-        <h1><a href="/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/">Large language models are built on predicting the next token</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-19/">19 December 2026</a> · #37</p>
+        <h1 class="flip-title"><a href="/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/">Large language models are built on predicting the next token</a></h1>
         <p class="learn-hook">Answering, coding and acting as an agent all grow from one trained skill: guessing what text comes next.</p>
-        <p>A large language model, or LLM, is a neural network trained on huge amounts of text to predict the next token. Tokens are the small pieces into which text is split. Each token becomes an embedding, a list of numbers. A transformer then processes those embeddings, using attention to relate every word to every other word in the input. Training happens in stages: first pre-training on vast amounts of text, then fine-tuning and alignment intended to make the model helpful and safe. Reasoning training and tool use can then turn that next-token predictor into the engine behind an AI agent.</p>
+        <p class="learn-body">A large language model, or LLM, is a neural network trained on huge amounts of text to predict the next token. Tokens are the small pieces into which text is split. Each token becomes an embedding, a list of numbers. A transformer then processes those embeddings, using attention to relate every word to every other word in the input. Training happens in stages: first pre-training on vast amounts of text, then fine-tuning and alignment intended to make the model helpful and safe. Reasoning training and tool use can then turn that next-token predictor into the engine behind an AI agent.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>Knowing this mechanism makes LLM behaviour less mysterious: capability is built by training a predictor, then fine-tuning and aligning it for helpful, safe use.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>An LLM predicts the next token; everything else is built on that skill.</p>
         <p class="learn-source">Source: <a href="https://www.cita.ac/blog/how-large-language-models-work/" rel="noopener noreferrer">www.cita.ac</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="37">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="37" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/" data-title="Large language models are built on predicting the next token">Share</button>
-          <a class="learn-btn" href="/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/large-language-models-are-built-on-predicting-the-next-token-37/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>

@@ -162,6 +162,18 @@
   .learn-flip-card .flip-back { transform: rotateY(180deg); }
   .learn-flip-card .flip-face > * { order: 0; flex: none; }
   .learn-flip-card .flip-face > .learn-body { flex: 0 1 auto; }
+  .learn-flip-card .flip-front > .flip-label { order: 1; }
+  .learn-flip-card .flip-front > .flip-title { order: 2; }
+  .learn-flip-card .flip-front > .learn-hook { order: 3; }
+  .learn-flip-card .flip-front > .learn-why { order: 4; }
+  .learn-flip-card .flip-front > .flip-btn { order: 5; }
+  .learn-flip-card .flip-front > .learn-actions { order: 6; }
+  .learn-flip-card .flip-back > .flip-back-label { order: 1; }
+  .learn-flip-card .flip-back > .learn-body { order: 2; }
+  .learn-flip-card .flip-back > .learn-takeaway { order: 3; }
+  .learn-flip-card .flip-back > .learn-source { order: 4; }
+  .learn-flip-card .flip-back > .flip-btn { order: 5; }
+  .learn-flip-card .flip-back > .learn-actions { order: 6; }
   .learn-flip-card .flip-title { font-size: clamp(1.75rem, 8vw, 2.3rem); margin: 1rem 0 .9rem; }
   .learn-flip-card .learn-hook { font-size: var(--text-lg); }
   .learn-flip-card .learn-why { margin: 1.1rem 0 0; }

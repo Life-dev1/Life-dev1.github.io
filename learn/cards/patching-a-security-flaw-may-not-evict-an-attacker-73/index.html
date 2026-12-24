@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Patching a security flaw may not evict an attacker", "description": "Some intruders leave behind accounts, files or stolen keys that survive the fix for the hole they entered through.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-21T23:52:47.606Z", "url": "https://yusan.me/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/", "articleSection": "Technology", "isBasedOn": "https://www.originbrief.app/en/reports/cybersecurity-threats/2026-12-21/weekly"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-22/">22 December 2026</a></p>
       <article class="learn-card" id="card-73" data-id="73" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-22/">22 December 2026</a> · #73</p>
-        <h1><a href="/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/">Patching a security flaw may not evict an attacker</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-22/">22 December 2026</a> · #73</p>
+        <h1 class="flip-title"><a href="/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/">Patching a security flaw may not evict an attacker</a></h1>
         <p class="learn-hook">Some intruders leave behind accounts, files or stolen keys that survive the fix for the hole they entered through.</p>
-        <p>A weekly cybersecurity report describes a flaw, rated CVSS 10, in Cisco ASA/FTD firewalls that was exploited from November even though fixed releases appeared in September. The wider lesson is persistence: Barracuda&#x27;s ESG flaw involved planted files that patching does not remove, while stolen NemesIIS machine keys, planted FortiWeb administrator accounts and persistent vCenter administrators can also outlive fixes. In other words, closing the original hole may stop new entry through that flaw, but it does not automatically evict someone who has already created another way back in or taken credentials.</p>
+        <p class="learn-body">A weekly cybersecurity report describes a flaw, rated CVSS 10, in Cisco ASA/FTD firewalls that was exploited from November even though fixed releases appeared in September. The wider lesson is persistence: Barracuda&#x27;s ESG flaw involved planted files that patching does not remove, while stolen NemesIIS machine keys, planted FortiWeb administrator accounts and persistent vCenter administrators can also outlive fixes. In other words, closing the original hole may stop new entry through that flaw, but it does not automatically evict someone who has already created another way back in or taken credentials.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>Incident response therefore has to search for persistence and compromised credentials, not merely install the patched release and declare the system clean.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>A patch closes a door; it does not prove nobody is still inside.</p>
         <p class="learn-source">Source: <a href="https://www.originbrief.app/en/reports/cybersecurity-threats/2026-12-21/weekly" rel="noopener noreferrer">www.originbrief.app</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="73">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="73" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/" data-title="Patching a security flaw may not evict an attacker">Share</button>
-          <a class="learn-btn" href="/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/patching-a-security-flaw-may-not-evict-an-attacker-73/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>

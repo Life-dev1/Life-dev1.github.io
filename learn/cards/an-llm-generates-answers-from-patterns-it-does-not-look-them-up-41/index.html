@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css" />
+  <link rel="stylesheet" href="/learn/learn.css?v=10669425" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "An LLM generates answers from patterns, it does not look them up", "description": "Its memory is stored in billions or more adjustable numbers, and it reads text in tokens rather than words.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-19T03:08:06.940Z", "url": "https://yusan.me/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/", "articleSection": "Technology", "isBasedOn": "https://www.artificialintelligencefutures.com/how-large-language-models-work.htm"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-19/">19 December 2026</a></p>
       <article class="learn-card" id="card-41" data-id="41" data-category="technology">
-        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-19/">19 December 2026</a> · #41</p>
-        <h1><a href="/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/">An LLM generates answers from patterns, it does not look them up</a></h1>
+        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-19/">19 December 2026</a> · #41</p>
+        <h1 class="flip-title"><a href="/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/">An LLM generates answers from patterns, it does not look them up</a></h1>
         <p class="learn-hook">Its memory is stored in billions or more adjustable numbers, and it reads text in tokens rather than words.</p>
-        <p>A large language model is a very large neural network trained on trillions of words to predict the next piece of text. It does not look answers up; it generates them from patterns learned during training. The adjustable numbers where it stores what it has learned are called parameters. GPT-3, from 2020, had 175 billion parameters, while today&#x27;s largest models are thought to have over a trillion. Models also read and write in tokens, not words: in English, one token averages about three-quarters of a word. Leading 2026 models can take in around a million tokens at once, roughly 750,000 words, or several long novels. Training that scale uses thousands of specialised AI chips running for months in a data centre.</p>
+        <p class="learn-body">A large language model is a very large neural network trained on trillions of words to predict the next piece of text. It does not look answers up; it generates them from patterns learned during training. The adjustable numbers where it stores what it has learned are called parameters. GPT-3, from 2020, had 175 billion parameters, while today&#x27;s largest models are thought to have over a trillion. Models also read and write in tokens, not words: in English, one token averages about three-quarters of a word. Leading 2026 models can take in around a million tokens at once, roughly 750,000 words, or several long novels. Training that scale uses thousands of specialised AI chips running for months in a data centre.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>Scale explains why these systems can handle novel-length input, while the generate-don&#x27;t-lookup design is a reason to check answers rather than assume retrieval.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>An LLM&#x27;s knowledge lives in its parameters, and its answers are generated, not looked up.</p>
         <p class="learn-source">Source: <a href="https://www.artificialintelligencefutures.com/how-large-language-models-work.htm" rel="noopener noreferrer">www.artificialintelligencefutures.com</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="41">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="41" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/" data-title="An LLM generates answers from patterns, it does not look them up">Share</button>
-          <a class="learn-btn" href="/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/">Open card</a>
+          <a class="learn-btn learn-open" href="/learn/cards/an-llm-generates-answers-from-patterns-it-does-not-look-them-up-41/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js" defer></script>
+  <script src="/learn/learn.js?v=10669425" defer></script>
 </body>
 </html>
