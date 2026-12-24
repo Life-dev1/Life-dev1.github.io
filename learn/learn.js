@@ -59,14 +59,18 @@
         return el.getBoundingClientRect().top + window.scrollY - 64;
       };
       window.scrollTo({ top: target(), behavior: 'smooth' });
-      // Browser chrome resizing (100dvh) can shift the landing spot;
-      // correct once the smooth scroll settles.
-      setTimeout(function () {
-        var top = target();
-        if (Math.abs(window.scrollY - top) > 2) {
-          window.scrollTo({ top: top, behavior: 'instant' });
-        }
-      }, 500);
+      // Browser chrome resizing (100dvh) can shift the landing spot as
+      // it collapses; correct after the scroll settles, but only while
+      // still near the target so a user swipe is never fought.
+      [500, 1100].forEach(function (delay) {
+        setTimeout(function () {
+          var top = target();
+          var off = Math.abs(window.scrollY - top);
+          if (off > 2 && off < 180) {
+            window.scrollTo({ top: top, behavior: 'instant' });
+          }
+        }, delay);
+      });
     } else {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
