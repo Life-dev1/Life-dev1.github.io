@@ -55,8 +55,18 @@
   function scrollToCard(el) {
     if (!el) return;
     if (mobileFeed && mobileFeed.matches) {
-      var top = el.getBoundingClientRect().top + window.scrollY - 64;
-      window.scrollTo({ top: top, behavior: 'smooth' });
+      var target = function () {
+        return el.getBoundingClientRect().top + window.scrollY - 64;
+      };
+      window.scrollTo({ top: target(), behavior: 'smooth' });
+      // Browser chrome resizing (100dvh) can shift the landing spot;
+      // correct once the smooth scroll settles.
+      setTimeout(function () {
+        var top = target();
+        if (Math.abs(window.scrollY - top) > 2) {
+          window.scrollTo({ top: top, behavior: 'instant' });
+        }
+      }, 500);
     } else {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
