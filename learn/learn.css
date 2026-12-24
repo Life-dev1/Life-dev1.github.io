@@ -142,20 +142,20 @@
   .learn-actions .learn-btn { flex: 1 1 calc(50% - .55rem); }
 
   /* Reel mode: one full-screen flip card at a time (main feed only). */
-  /* Header (64px) + sticky controls (74px) stay pinned; each card fills
+  /* Header (64px) + sticky controls (82px) stay pinned; each card fills
      the rest of the screen below them. */
-  html.learn-snap { scroll-snap-type: y proximity; scroll-padding-top: 138px; }
-  .learn-hero { min-height: calc(100dvh - 138px); display: flex; align-items: center; padding: 2rem 0; scroll-snap-align: start; }
+  html.learn-snap { scroll-snap-type: y proximity; scroll-padding-top: 146px; }
+  .learn-hero { min-height: calc(100dvh - 146px); display: flex; align-items: center; padding: 1.2rem 0; scroll-snap-align: start; }
   .learn-start { display: inline-flex; margin-top: 1.5rem; min-height: 48px; padding: .7rem 1.4rem; font-size: var(--text-base); }
-  .learn-controls { position: sticky; top: 64px; height: 74px; overflow: hidden; }
+  .learn-controls { position: sticky; top: 64px; height: 82px; overflow: hidden; }
   .learn-controls-inner { gap: .35rem; padding-top: .45rem; padding-bottom: .45rem; }
   .learn-controls .filter-btn { min-height: 34px; padding: .3rem .8rem; }
   .learn-progress-row { width: 100%; }
-  .learn-feed { max-width: none; padding: 0; gap: 0; scroll-margin-top: 138px; }
+  .learn-feed { max-width: none; padding: 0; gap: 0; scroll-margin-top: 146px; }
   .learn-flip-card {
-    height: calc(100dvh - 138px); min-height: min(480px, calc(100dvh - 138px));
+    height: calc(100dvh - 146px); min-height: min(480px, calc(100dvh - 146px));
     border: none; border-bottom: 1px solid var(--line); border-radius: 0;
-    padding: 0; scroll-snap-align: start; scroll-snap-stop: always; scroll-margin-top: 138px;
+    padding: 0; scroll-snap-align: start; scroll-snap-stop: always; scroll-margin-top: 146px;
     perspective: 1200px; background: var(--surface);
   }
   .learn-flip-card .flip-inner { display: block; position: relative; height: 100%; transform-style: preserve-3d; transition: transform .45s ease; }
@@ -186,7 +186,7 @@
   .learn-flip-card .flip-title { font-size: clamp(1.75rem, 8vw, 2.3rem); margin: 1rem 0 .9rem; }
   .learn-flip-card .learn-hook { font-size: var(--text-lg); }
   .learn-flip-card .learn-why { margin: 1.1rem 0 0; }
-  .learn-flip-card .learn-body { font-size: 1.02rem; line-height: 1.6; overflow-y: auto; min-height: 0; padding-right: .2rem; }
+  .learn-flip-card .learn-body { font-size: 1.02rem; line-height: 1.6; overflow-y: auto; min-height: 0; padding-right: .2rem; padding-bottom: .35rem; }
   .learn-flip-card .learn-takeaway { margin-top: 1rem; }
   .learn-flip-card .learn-source { margin-top: .7rem; }
   .flip-back-label { display: block; margin-bottom: 1rem; }

@@ -62,11 +62,13 @@
           (controls ? controls.offsetHeight : 0);
         return el.getBoundingClientRect().top + window.scrollY - offset;
       };
-      window.scrollTo({ top: target(), behavior: 'smooth' });
+      // Instant, not smooth: a smooth scroll gets pulled back by
+      // scroll-snap proximity and lands short of the card.
+      window.scrollTo({ top: target(), behavior: 'instant' });
       // Browser chrome resizing (100dvh) can shift the landing spot as
-      // it collapses; correct after the scroll settles, but only while
-      // still near the target so a user swipe is never fought.
-      [500, 1100].forEach(function (delay) {
+      // it collapses; correct after it settles, but only while still
+      // near the target so a user swipe is never fought.
+      [350, 900].forEach(function (delay) {
         setTimeout(function () {
           var top = target();
           var off = Math.abs(window.scrollY - top);
