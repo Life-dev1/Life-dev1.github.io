@@ -155,7 +155,7 @@ def footer():
 """.replace("__ASSET_V__", ASSET_V)
 
 
-def card_html(card, heading="h2", actions=True, flip=False):
+def card_html(card, heading="h2", actions=True):
     d = pretty_date(local_date(card))
     cat = CATEGORIES[card["category"]]
     action_html = ""
@@ -165,45 +165,16 @@ def card_html(card, heading="h2", actions=True, flip=False):
           <button type="button" class="learn-btn primary" data-action="learned" data-id="{card['id']}">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="{card['id']}" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="{SITE}{card['url']}" data-title="{esc(card['title'])}">Share</button>
-          <a class="learn-btn learn-open" href="{card['url']}">Open card</a>
+          <a class="learn-btn" href="{card['url']}">Open card</a>
         </div>"""
-    label = f"""<p class="label flip-label"><a href="/learn/{card['category']}/">{cat}</a> · <a href="/learn/{card['date']}/">{d}</a> · #{card['id']}</p>"""
-    title = f"""<{heading} class="flip-title"><a href="{card['url']}">{esc(card['title'])}</a></{heading}>"""
-    hook = f"""<p class="learn-hook">{esc(card['hook'])}</p>"""
-    body = f"""<p class="learn-body">{esc(card['body'])}</p>"""
-    why = f"""<div class="learn-why"><p class="label">Why it matters</p><p>{esc(card['whyItMatters'])}</p></div>"""
-    takeaway = f"""<p class="learn-takeaway"><span>Takeaway</span>{esc(card['takeaway'])}</p>"""
-    source = f"""<p class="learn-source">Source: <a href="{esc(card['sourceUrl'])}" rel="noopener noreferrer">{esc(card['sourceName'])}</a></p>"""
-    if flip:
-        # Main feed only: on mobile this renders as a full-screen flip card
-        # (front: hook + why; back: mechanism + takeaway). On desktop the
-        # faces flatten via CSS order, keeping the original layout.
-        return f"""      <article class="learn-card learn-flip-card" id="card-{card['id']}" data-id="{card['id']}" data-category="{card['category']}">
-        <div class="flip-inner">
-          <section class="flip-face flip-front" aria-label="Card front">
-            {label}
-            {title}
-            {hook}
-            {why}
-            <button type="button" class="flip-btn" data-action="flip" aria-expanded="false">Tap to flip · mechanism + takeaway</button>{action_html}
-          </section>
-          <section class="flip-face flip-back" aria-label="Card back">
-            <p class="label flip-back-label">{cat} · #{card['id']} · mechanism</p>
-            {body}
-            {takeaway}
-            {source}
-            <button type="button" class="flip-btn" data-action="flip" aria-expanded="true">Back to front</button>{action_html}
-          </section>
-        </div>
-      </article>"""
     return f"""      <article class="learn-card" id="card-{card['id']}" data-id="{card['id']}" data-category="{card['category']}">
-        {label}
-        {title}
-        {hook}
-        {body}
-        {why}
-        {takeaway}
-        {source}{action_html}
+        <p class="label"><a href="/learn/{card['category']}/">{cat}</a> · <a href="/learn/{card['date']}/">{d}</a> · #{card['id']}</p>
+        <{heading}><a href="{card['url']}">{esc(card['title'])}</a></{heading}>
+        <p class="learn-hook">{esc(card['hook'])}</p>
+        <p>{esc(card['body'])}</p>
+        <div class="learn-why"><p class="label">Why it matters</p><p>{esc(card['whyItMatters'])}</p></div>
+        <p class="learn-takeaway"><span>Takeaway</span>{esc(card['takeaway'])}</p>
+        <p class="learn-source">Source: <a href="{esc(card['sourceUrl'])}" rel="noopener noreferrer">{esc(card['sourceName'])}</a></p>{action_html}
       </article>"""
 
 
@@ -285,7 +256,6 @@ def main():
         <p class="lede">I built this to learn something worthwhile every day — not trivia, but ideas worth knowing, with the mechanism, why it matters, and the source. New cards land every morning. Scroll, tap “Got it”, and the next one is waiting.</p>
         <p class="learn-stats">{len(cards)} cards · Updated {pretty_date(updated)} · <a href="/learn/feed.xml">RSS</a> · <a href="/reviews/">Reviews deep dives</a> · <a href="https://www.instagram.com/reviewer.inc/" rel="noopener noreferrer">@reviewer.inc</a></p>
         <p class="learn-device-note">Your progress is yours: Save and “Got it” are stored only in this browser on this device — no account, and nothing syncs to anyone else.</p>
-        <button type="button" class="learn-btn primary learn-start" id="learn-start">Start scrolling ↓</button>
       </div>
     </section>
     <section class="learn-controls" aria-label="Card filters">
@@ -293,14 +263,11 @@ def main():
         <div class="filter-row" role="group" aria-label="Filter cards">
           {filter_html}
         </div>
-        <div class="learn-progress-row">
-          <p class="learn-progress" id="learn-progress" aria-live="polite"></p>
-          <p class="learn-position" id="learn-position" aria-hidden="true" hidden></p>
-        </div>
+        <p class="learn-progress" id="learn-progress" aria-live="polite"></p>
       </div>
     </section>
     <section class="wrap learn-feed" id="learn-feed" aria-label="Knowledge cards">
-{chr(10).join(card_html(c, flip=True) for c in cards)}
+{chr(10).join(card_html(c) for c in cards)}
       <p class="learn-empty" id="learn-empty" hidden>Nothing here yet. Cards you save or mark “Got it” will appear under Saved and Learned.</p>
     </section>
     <section class="wrap learn-archive">

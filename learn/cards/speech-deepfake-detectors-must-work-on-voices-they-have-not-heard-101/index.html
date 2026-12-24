@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/learn/learn.css?v=db380a0e" />
+  <link rel="stylesheet" href="/learn/learn.css?v=fec8c97c" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Speech-deepfake detectors must work on voices they have not heard", "description": "A detector can look solved in its own test set and still fail when the fake voice, language or channel changes.", "author": {"@type": "Person", "name": "Yusan Wong", "url": "https://yusan.me/"}, "datePublished": "2026-12-24T00:16:07.797Z", "url": "https://yusan.me/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/", "articleSection": "Technology", "isBasedOn": "https://svrnsys.com/ai"}</script>
 </head>
 <body>
@@ -42,10 +42,10 @@
     <section class="wrap learn-single">
       <p class="label learn-breadcrumb"><a href="/learn/">Learn</a> / <a href="/learn/technology/">Technology</a> / <a href="/learn/2026-12-24/">24 December 2026</a></p>
       <article class="learn-card" id="card-101" data-id="101" data-category="technology">
-        <p class="label flip-label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-24/">24 December 2026</a> · #101</p>
-        <h1 class="flip-title"><a href="/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/">Speech-deepfake detectors must work on voices they have not heard</a></h1>
+        <p class="label"><a href="/learn/technology/">Technology</a> · <a href="/learn/2026-12-24/">24 December 2026</a> · #101</p>
+        <h1><a href="/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/">Speech-deepfake detectors must work on voices they have not heard</a></h1>
         <p class="learn-hook">A detector can look solved in its own test set and still fail when the fake voice, language or channel changes.</p>
-        <p class="learn-body">AASIST4 is a detector for fake speech, trained on a very large amount of audio from many sources and built to work on voices it has never heard. That design targets a weakness the authors identify in earlier detectors: they can look solved on their own test sets, then fail on audio from new generators, languages and channels. A generator is the system that creates the fake speech; a channel is the route or recording conditions through which audio arrives. In other words, success on familiar examples does not prove success in the conditions where detection is needed. The report gives no accuracy result for AASIST4, so its advantage remains to be judged on unseen audio.</p>
+        <p>AASIST4 is a detector for fake speech, trained on a very large amount of audio from many sources and built to work on voices it has never heard. That design targets a weakness the authors identify in earlier detectors: they can look solved on their own test sets, then fail on audio from new generators, languages and channels. A generator is the system that creates the fake speech; a channel is the route or recording conditions through which audio arrives. In other words, success on familiar examples does not prove success in the conditions where detection is needed. The report gives no accuracy result for AASIST4, so its advantage remains to be judged on unseen audio.</p>
         <div class="learn-why"><p class="label">Why it matters</p><p>Real-world detection is valuable precisely when the source is new, so benchmarks using familiar audio can overstate readiness.</p></div>
         <p class="learn-takeaway"><span>Takeaway</span>Judge a deepfake detector by unseen generators, languages and channels—not its home test set.</p>
         <p class="learn-source">Source: <a href="https://svrnsys.com/ai" rel="noopener noreferrer">svrnsys.com</a></p>
@@ -53,7 +53,7 @@
           <button type="button" class="learn-btn primary" data-action="learned" data-id="101">Got it</button>
           <button type="button" class="learn-btn" data-action="saved" data-id="101" aria-pressed="false">Save</button>
           <button type="button" class="learn-btn" data-action="share" data-url="https://yusan.me/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/" data-title="Speech-deepfake detectors must work on voices they have not heard">Share</button>
-          <a class="learn-btn learn-open" href="/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/">Open card</a>
+          <a class="learn-btn" href="/learn/cards/speech-deepfake-detectors-must-work-on-voices-they-have-not-heard-101/">Open card</a>
         </div>
       </article>
       <nav class="learn-card-nav" aria-label="More cards">
@@ -95,6 +95,6 @@
     nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='☰';}});
     document.getElementById('yr').textContent=new Date().getFullYear();
   </script>
-  <script src="/learn/learn.js?v=db380a0e" defer></script>
+  <script src="/learn/learn.js?v=fec8c97c" defer></script>
 </body>
 </html>
