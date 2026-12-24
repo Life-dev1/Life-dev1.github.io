@@ -288,13 +288,15 @@ def main():
         <button type="button" class="learn-btn primary learn-start" id="learn-start">Start scrolling ↓</button>
       </div>
     </section>
-    <p class="learn-position" id="learn-position" aria-hidden="true" hidden></p>
     <section class="learn-controls" aria-label="Card filters">
       <div class="wrap learn-controls-inner">
         <div class="filter-row" role="group" aria-label="Filter cards">
           {filter_html}
         </div>
-        <p class="learn-progress" id="learn-progress" aria-live="polite"></p>
+        <div class="learn-progress-row">
+          <p class="learn-progress" id="learn-progress" aria-live="polite"></p>
+          <p class="learn-position" id="learn-position" aria-hidden="true" hidden></p>
+        </div>
       </div>
     </section>
     <section class="wrap learn-feed" id="learn-feed" aria-label="Knowledge cards">

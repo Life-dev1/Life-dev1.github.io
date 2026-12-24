@@ -56,7 +56,11 @@
     if (!el) return;
     if (mobileFeed && mobileFeed.matches) {
       var target = function () {
-        return el.getBoundingClientRect().top + window.scrollY - 64;
+        var header = document.querySelector('.site-header');
+        var controls = document.querySelector('.learn-controls');
+        var offset = (header ? header.offsetHeight : 64) +
+          (controls ? controls.offsetHeight : 0);
+        return el.getBoundingClientRect().top + window.scrollY - offset;
       };
       window.scrollTo({ top: target(), behavior: 'smooth' });
       // Browser chrome resizing (100dvh) can shift the landing spot as
