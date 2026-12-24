@@ -52,6 +52,16 @@
     if (card.classList.contains('learn-flip-card')) setFlipped(card, false);
   });
 
+  function scrollToCard(el) {
+    if (!el) return;
+    if (mobileFeed && mobileFeed.matches) {
+      var top = el.getBoundingClientRect().top + window.scrollY - 64;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    } else {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
   function visible(card) {
     var id = Number(card.getAttribute('data-id'));
     if (currentFilter === 'learned') return has('learned', id);
@@ -96,7 +106,7 @@
         b.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
       render();
-      if (feed) feed.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (feed) scrollToCard(cards.filter(visible)[0] || feed);
     });
   });
 
@@ -153,7 +163,7 @@
       render();
       if (next) {
         if (next.classList.contains('learn-flip-card')) setFlipped(next, false);
-        next.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        scrollToCard(next);
       } else if (!wasLearned && feed) {
         var controls = document.querySelector('.learn-controls');
         if (controls) controls.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -165,7 +175,7 @@
   if (startBtn) {
     startBtn.addEventListener('click', function () {
       var first = cards.filter(visible)[0];
-      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (first) scrollToCard(first);
       else if (feed) feed.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
