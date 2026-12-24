@@ -117,6 +117,20 @@
 .learn-related { border-top: 1px solid var(--line); padding-top: 2rem; }
 .learn-related .learn-summary:first-of-type { border-top: none; }
 
+/* Flip cards (main feed). Desktop: faces flatten into the original layout. */
+.learn-start, .learn-position { display: none; }
+.learn-flip-card { display: flex; flex-direction: column; }
+.flip-inner, .flip-face { display: contents; }
+.learn-flip-card .flip-label { order: 1; }
+.learn-flip-card .flip-title { order: 2; }
+.learn-flip-card .learn-hook { order: 3; }
+.learn-flip-card .learn-body { order: 4; }
+.learn-flip-card .learn-why { order: 5; }
+.learn-flip-card .learn-takeaway { order: 6; }
+.learn-flip-card .learn-source { order: 7; }
+.learn-flip-card .flip-front .learn-actions { order: 8; }
+.flip-btn, .flip-back-label, .learn-flip-card .flip-back .learn-actions { display: none; }
+
 @media (max-width: 640px) {
   .learn-controls { top: 64px; }
   .learn-controls-inner { align-items: flex-start; flex-direction: column; gap: .55rem; }
@@ -125,7 +139,55 @@
   .filter-btn { white-space: nowrap; }
   .learn-card { scroll-margin-top: 190px; } .learn-feed { scroll-margin-top: 190px; }
   .learn-actions .learn-btn { flex: 1 1 calc(50% - .55rem); }
+
+  /* Reel mode: one full-screen flip card at a time (main feed only). */
+  html.learn-snap { scroll-snap-type: y proximity; scroll-padding-top: 64px; }
+  .learn-hero { min-height: calc(100dvh - 64px); display: flex; align-items: center; padding: 2rem 0; scroll-snap-align: start; }
+  .learn-start { display: inline-flex; margin-top: 1.5rem; min-height: 48px; padding: .7rem 1.4rem; font-size: var(--text-base); }
+  .learn-controls { position: static; scroll-snap-align: start; }
+  .learn-feed { max-width: none; padding: 0; gap: 0; scroll-margin-top: 64px; }
+  .learn-flip-card {
+    height: calc(100dvh - 64px); min-height: 480px;
+    border: none; border-bottom: 1px solid var(--line); border-radius: 0;
+    padding: 0; scroll-snap-align: start; scroll-snap-stop: always; scroll-margin-top: 64px;
+    perspective: 1200px; background: var(--surface);
+  }
+  .learn-flip-card .flip-inner { display: block; position: relative; height: 100%; transform-style: preserve-3d; transition: transform .45s ease; }
+  .learn-flip-card.is-flipped .flip-inner { transform: rotateY(180deg); }
+  .learn-flip-card .flip-face {
+    display: flex; flex-direction: column; position: absolute; inset: 0;
+    padding: 1.4rem var(--gutter) calc(1.1rem + env(safe-area-inset-bottom));
+    backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden;
+  }
+  .learn-flip-card .flip-back { transform: rotateY(180deg); }
+  .learn-flip-card .flip-title { font-size: clamp(1.75rem, 8vw, 2.3rem); margin: 1rem 0 .9rem; }
+  .learn-flip-card .learn-hook { font-size: var(--text-lg); }
+  .learn-flip-card .learn-why { margin: 1.1rem 0 0; }
+  .learn-flip-card .learn-body { font-size: 1.02rem; line-height: 1.6; overflow-y: auto; min-height: 0; padding-right: .2rem; }
+  .learn-flip-card .learn-takeaway { margin-top: 1rem; }
+  .learn-flip-card .learn-source { margin-top: .7rem; }
+  .flip-back-label { display: block; margin-bottom: 1rem; }
+  .flip-btn {
+    display: block; width: 100%; margin-top: auto; min-height: 48px;
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600;
+    color: var(--ink); background: var(--bg-alt); border: 1px solid var(--line);
+    border-radius: 999px; cursor: pointer; padding: .7rem 1rem;
+  }
+  .learn-flip-card .learn-actions { display: flex; margin-top: .7rem; padding-top: .9rem; }
+  .learn-flip-card .flip-back .learn-actions { display: flex; }
+  .learn-flip-card .learn-actions .learn-btn { flex: 1 1 0; min-height: 48px; }
+  .learn-flip-card .learn-actions .learn-btn.primary { flex: 1.6 1 0; }
+  .learn-flip-card .learn-open { display: none; }
+  .learn-position {
+    display: block; position: fixed; top: 74px; right: .8rem; z-index: 45;
+    font-family: var(--font-mono); font-size: var(--text-xs); color: var(--muted);
+    background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+    border: 1px solid var(--line); border-radius: 999px; padding: .25rem .65rem;
+  }
+  .learn-position[hidden] { display: none; }
+  .learn-archive { scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) {
   .filter-btn, .learn-btn { transition: none; }
+  .learn-flip-card .flip-inner { transition: none; }
 }

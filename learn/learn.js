@@ -26,6 +26,31 @@
   var progress = document.getElementById('learn-progress');
   var empty = document.getElementById('learn-empty');
   var currentFilter = 'all';
+  var mobileFeed = feed && window.matchMedia('(max-width: 640px)');
+  if (mobileFeed && mobileFeed.matches) document.documentElement.classList.add('learn-snap');
+
+  function setFlipped(card, flipped) {
+    card.classList.toggle('is-flipped', flipped);
+    var front = card.querySelector('.flip-front');
+    var back = card.querySelector('.flip-back');
+    var reel = mobileFeed && mobileFeed.matches;
+    if (front) {
+      front.toggleAttribute('inert', !!reel && flipped);
+      if (reel) front.setAttribute('aria-hidden', flipped ? 'true' : 'false');
+      else front.removeAttribute('aria-hidden');
+    }
+    if (back) {
+      back.toggleAttribute('inert', !!reel && !flipped);
+      if (reel) back.setAttribute('aria-hidden', flipped ? 'false' : 'true');
+      else back.removeAttribute('aria-hidden');
+    }
+    card.querySelectorAll('[data-action="flip"]').forEach(function (b) {
+      b.setAttribute('aria-expanded', flipped ? 'true' : 'false');
+    });
+  }
+  cards.forEach(function (card) {
+    if (card.classList.contains('learn-flip-card')) setFlipped(card, false);
+  });
 
   function visible(card) {
     var id = Number(card.getAttribute('data-id'));
@@ -44,13 +69,13 @@
       card.hidden = !show;
       if (show) shown++;
       card.classList.toggle('is-learned', has('learned', id));
-      var learnedBtn = card.querySelector('[data-action="learned"]');
-      if (learnedBtn) learnedBtn.textContent = has('learned', id) ? 'Back to feed' : 'Got it';
-      var savedBtn = card.querySelector('[data-action="saved"]');
-      if (savedBtn) {
+      card.querySelectorAll('[data-action="learned"]').forEach(function (learnedBtn) {
+        learnedBtn.textContent = has('learned', id) ? 'Back to feed' : 'Got it';
+      });
+      card.querySelectorAll('[data-action="saved"]').forEach(function (savedBtn) {
         savedBtn.textContent = has('saved', id) ? 'Saved' : 'Save';
         savedBtn.setAttribute('aria-pressed', has('saved', id) ? 'true' : 'false');
-      }
+      });
     });
     if (empty) empty.hidden = shown !== 0;
     if (progress) {
@@ -77,8 +102,20 @@
 
   document.addEventListener('click', function (event) {
     var btn = event.target.closest('[data-action]');
-    if (!btn) return;
+    if (!btn) {
+      // Tap anywhere else on a mobile flip card to flip it.
+      if (mobileFeed && mobileFeed.matches && !event.target.closest('a, button')) {
+        var tapCard = event.target.closest('.learn-flip-card');
+        if (tapCard) setFlipped(tapCard, !tapCard.classList.contains('is-flipped'));
+      }
+      return;
+    }
     var action = btn.getAttribute('data-action');
+    if (action === 'flip') {
+      var flipCard = btn.closest('.learn-flip-card');
+      if (flipCard) setFlipped(flipCard, !flipCard.classList.contains('is-flipped'));
+      return;
+    }
     if (action === 'share') {
       var url = btn.getAttribute('data-url');
       var title = btn.getAttribute('data-title') || document.title;
@@ -115,6 +152,7 @@
       toggle('learned', id);
       render();
       if (next) {
+        if (next.classList.contains('learn-flip-card')) setFlipped(next, false);
         next.scrollIntoView({ behavior: 'smooth', block: 'start' });
       } else if (!wasLearned && feed) {
         var controls = document.querySelector('.learn-controls');
@@ -122,6 +160,30 @@
       }
     }
   });
+
+  var startBtn = document.getElementById('learn-start');
+  if (startBtn) {
+    startBtn.addEventListener('click', function () {
+      var first = cards.filter(visible)[0];
+      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      else if (feed) feed.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  var position = document.getElementById('learn-position');
+  if (position && mobileFeed && mobileFeed.matches && 'IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var shown = cards.filter(visible);
+        var idx = shown.indexOf(entry.target);
+        if (idx === -1) { position.hidden = true; return; }
+        position.textContent = (idx + 1) + ' / ' + shown.length;
+        position.hidden = false;
+      });
+    }, { threshold: 0.6 });
+    cards.forEach(function (card) { observer.observe(card); });
+  }
 
   render();
 })();
