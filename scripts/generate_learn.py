@@ -33,7 +33,9 @@ CATEGORIES = {
     "science": "Science",
 }
 REQUIRED = ["id", "title", "hook", "body", "whyItMatters", "takeaway",
-            "category", "sourceName", "sourceUrl", "createdAt"]
+            "category", "sourceName", "sourceUrl", "createdAt",
+            "teaser", "question", "options", "answer", "set"]
+SETS = {"Energy & materials", "Outbreaks & risk", "Food & health"}
 
 
 def esc(value):
@@ -76,6 +78,11 @@ def load_cards(root):
             raise ValueError(f"card {card['id']} bad category {card['category']}")
         if not card["sourceUrl"].startswith(("https://", "http://")):
             raise ValueError(f"card {card['id']} bad sourceUrl")
+        if len(card["options"]) != 3 or card["answer"] not in (0, 1, 2):
+            raise ValueError(f"card {card['id']} bad guess options")
+        if card["set"] not in SETS:
+            raise ValueError(f"card {card['id']} bad set {card['set']}")
+        card.setdefault("rare", False)
         card["slug"] = slugify(card["title"], card["id"])
         card["url"] = f"/learn/cards/{card['slug']}/"
         card["date"] = local_date(card).isoformat()
@@ -242,6 +249,14 @@ def main():
         "author": {"@type": "Person", "name": "Yusan Wong", "url": f"{SITE}/"},
         "description": "Daily words-only knowledge cards on technology, medicine, healthcare and science, each with its source.",
     })
+    deck_data = json.dumps([{
+        "id": c["id"], "category": CATEGORIES[c["category"]], "day": c["date"],
+        "date": pretty_date(local_date(c)), "url": c["url"], "title": c["title"],
+        "teaser": c["teaser"], "question": c["question"], "options": c["options"],
+        "answer": c["answer"], "set": c["set"], "rare": bool(c["rare"]),
+        "body": c["body"], "why": c["whyItMatters"], "takeaway": c["takeaway"],
+        "sourceName": c["sourceName"], "sourceUrl": c["sourceUrl"],
+    } for c in cards], ensure_ascii=False).replace("</", "<\\/")
     main_html = head(
         "Learn — daily knowledge cards | Yusan Wong",
         "A daily knowledge doomscroll by Yusan Wong: short, sourced, words-only cards on technology, medicine, healthcare and science. New cards every morning.",
@@ -249,26 +264,38 @@ def main():
         extra=f'<script type="application/ld+json">{json_ld}</script>',
     ) + header() + f"""
   <main id="main">
+    <section class="flash-app" aria-label="Daily knowledge flashcards">
+      <div class="flash-topbar">
+        <div class="flash-top-row">
+          <div class="flash-brand">Learn <em>flashcards</em></div>
+          <div class="flash-streak" id="flash-streak"></div>
+          <button type="button" class="flash-archive-btn" id="flash-archive-btn">Archive</button>
+        </div>
+        <div class="flash-progress-wrap">
+          <div class="flash-progress-track"><div class="flash-progress-fill" id="flash-progress-fill"></div></div>
+          <div class="flash-progress" id="flash-progress" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="flash-deck" id="flash-deck"></div>
+      <div class="flash-overlay" id="flash-overlay" role="dialog" aria-label="Card archive" hidden>
+        <div class="flash-sheet">
+          <h2>Archive</h2>
+          <p>Every daily batch stays here. Older batches don’t count toward today’s progress or streak. Your guesses, saves and streak are stored only in this browser on this device.</p>
+          <div id="flash-archive-list"></div>
+          <button type="button" class="flash-btn flash-close" id="flash-archive-close">Close</button>
+        </div>
+      </div>
+      <div class="flash-toast" id="flash-toast" role="status"></div>
+      <script type="application/json" id="flash-data">{deck_data}</script>
+    </section>
     <section class="learn-hero">
       <div class="wrap">
         <p class="label">Daily · Technology · Medicine · Healthcare · Science</p>
         <h1>Knowledge, <em>one card at a time.</em></h1>
-        <p class="lede">I built this to learn something worthwhile every day — not trivia, but ideas worth knowing, with the mechanism, why it matters, and the source. New cards land every morning. Scroll, tap “Got it”, and the next one is waiting.</p>
+        <p class="lede">I built this to learn something worthwhile every day — not trivia, but ideas worth knowing, with the mechanism, why it matters, and the source. Guess first, then flip the card: the reveal sticks better when you committed to an answer. New cards land every morning.</p>
         <p class="learn-stats">{len(cards)} cards · Updated {pretty_date(updated)} · <a href="/learn/feed.xml">RSS</a> · <a href="/reviews/">Reviews deep dives</a> · <a href="https://www.instagram.com/reviewer.inc/" rel="noopener noreferrer">@reviewer.inc</a></p>
-        <p class="learn-device-note">Your progress is yours: Save and “Got it” are stored only in this browser on this device — no account, and nothing syncs to anyone else.</p>
+        <p class="learn-device-note">Your progress is yours: guesses, Save, “Got it” and your streak are stored only in this browser on this device — no account, and nothing syncs to anyone else.</p>
       </div>
-    </section>
-    <section class="learn-controls" aria-label="Card filters">
-      <div class="wrap learn-controls-inner">
-        <div class="filter-row" role="group" aria-label="Filter cards">
-          {filter_html}
-        </div>
-        <p class="learn-progress" id="learn-progress" aria-live="polite"></p>
-      </div>
-    </section>
-    <section class="wrap learn-feed" id="learn-feed" aria-label="Knowledge cards">
-{chr(10).join(card_html(c) for c in cards)}
-      <p class="learn-empty" id="learn-empty" hidden>Nothing here yet. Cards you save or mark “Got it” will appear under Saved and Learned.</p>
     </section>
     <section class="wrap learn-archive">
       <p class="label">Archive by day</p>

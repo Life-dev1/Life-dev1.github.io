@@ -13,7 +13,17 @@
       "category": "technology",
       "sourceName": "nexuswild.com",
       "sourceUrl": "https://nexuswild.com/news/new-semiconductor-technologies-global-chip-industry/",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "TSMC, Samsung and Intel are all shipping a new transistor generation.",
+      "question": "What changes in gate-all-around transistors?",
+      "options": [
+        "The gate surrounds the channel more completely",
+        "The channel is removed entirely",
+        "Power flows through the gate"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 2,
@@ -25,7 +35,17 @@
       "category": "medicine",
       "sourceName": "www.sciencenews.org",
       "sourceUrl": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "A wheat-field soil sample near Regina yielded a new antibiotic, saskemycin.",
+      "question": "Where does saskemycin attack TB bacteria?",
+      "options": [
+        "The cell wall",
+        "A ribosome spot no clinical drug uses",
+        "Their DNA directly"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 3,
@@ -37,7 +57,17 @@
       "category": "healthcare",
       "sourceName": "www.newdawn.health",
       "sourceUrl": "https://www.newdawn.health/blog/do-annual-health-checkups-extend-life",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Seventeen randomized trials tested broad checkups in unselected adults.",
+      "question": "What did general health checks do to overall deaths?",
+      "options": [
+        "Cut them by about a fifth",
+        "Made no real difference",
+        "Increased them slightly"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 4,
@@ -49,7 +79,17 @@
       "category": "science",
       "sourceName": "physicsworld.com",
       "sourceUrl": "https://physicsworld.com/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Metallic clusters far heavier than single atoms entered a double-slit-type test.",
+      "question": "What did the sodium clusters show?",
+      "options": [
+        "They split into ions",
+        "They behaved only as solid particles",
+        "Wave-like quantum interference"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 5,
@@ -61,7 +101,17 @@
       "category": "technology",
       "sourceName": "www.mk.co.kr",
       "sourceUrl": "https://www.mk.co.kr/en/it/12226396",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Researchers borrowed DNA's four-base code for organic semiconductors.",
+      "question": "What does 'electronic DNA' combine on one chip?",
+      "options": [
+        "Storage, computing and encryption",
+        "Only long-term storage",
+        "Wireless charging and display"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 6,
@@ -73,7 +123,17 @@
       "category": "medicine",
       "sourceName": "www.thelegacybench.com",
       "sourceUrl": "https://www.thelegacybench.com/stories/breakthroughs-of-the-week-17-december-2026",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Galleri looks for DNA signals in one blood draw from adults 50 and over.",
+      "question": "What share of cancers diagnosed within a year did it find?",
+      "options": [
+        "About 85%",
+        "About 35%",
+        "About 5%"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 7,
@@ -85,7 +145,17 @@
       "category": "healthcare",
       "sourceName": "www.forwardfamilymedicine.com",
       "sourceUrl": "https://www.forwardfamilymedicine.com/blog/preventive-care-worth-it/",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Not all preventive care carries the same evidence behind it.",
+      "question": "Which approach does the evidence favour?",
+      "options": [
+        "Full-body MRI for everyone",
+        "Broad executive panels",
+        "Targeted, proven interventions"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 8,
@@ -97,7 +167,17 @@
       "category": "science",
       "sourceName": "climate.esa.int",
       "sourceUrl": "https://climate.esa.int/en/news-events/2026-climate-science-headlines-outlined-in-new-report/",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "More than 70 scientists synthesised what overshooting a warming limit means.",
+      "question": "What is already locked in by past emissions?",
+      "options": [
+        "Nothing irreversible yet",
+        "Ocean warming and sea-level rise for centuries",
+        "A fixed final temperature"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 9,
@@ -109,7 +189,17 @@
       "category": "technology",
       "sourceName": "zot.news",
       "sourceUrl": "https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Researchers varied the software around an AI model and watched its tool use.",
+      "question": "What can a passing benchmark score hide?",
+      "options": [
+        "An agent inventing missing tool data",
+        "Slower response times",
+        "Higher electricity use"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 10,
@@ -121,7 +211,17 @@
       "category": "medicine",
       "sourceName": "pharmabiz.com",
       "sourceUrl": "https://pharmabiz.com/NewsDetails.aspx?aid=192642&sid=2",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Etavopivat is a once-daily oral drug tested in a phase 3 sickle-cell trial.",
+      "question": "By how much did it cut the annualized crisis rate?",
+      "options": [
+        "About 5%",
+        "About 27%",
+        "About 70%"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 11,
@@ -133,7 +233,17 @@
       "category": "healthcare",
       "sourceName": "news.emory.edu",
       "sourceUrl": "https://news.emory.edu/features/2026/12/how-AI-is-improving-healthcare",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "A routine photograph of the back of the eye is being mined by AI.",
+      "question": "What might that eye image estimate?",
+      "options": [
+        "Future risk of diseases like diabetes and Alzheimer's",
+        "Only current eyesight",
+        "Blood type"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 12,
@@ -145,7 +255,17 @@
       "category": "science",
       "sourceName": "www.nature.com",
       "sourceUrl": "https://www.nature.com/nphys/articles?type=research-briefing",
-      "createdAt": "2026-12-18T13:19:08.485Z"
+      "createdAt": "2026-12-18T13:19:08.485Z",
+      "teaser": "Superconductors normally have a critical current where resistance appears.",
+      "question": "What happened with picosecond current pulses?",
+      "options": [
+        "Resistance appeared sooner",
+        "They travelled with zero resistance far above the usual limit",
+        "The material melted"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 13,
@@ -157,7 +277,17 @@
       "category": "technology",
       "sourceName": "timesofindia.indiatimes.com",
       "sourceUrl": "https://timesofindia.indiatimes.com/technology/aiq/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/articleshow/136824127.cms",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "A pre-written exploit failed against a server under heavy traffic.",
+      "question": "What did the AI model do instead?",
+      "options": [
+        "Gave up after one attempt",
+        "Copied the failed exploit exactly",
+        "Adapted the attack live and got in every run"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 14,
@@ -169,7 +299,17 @@
       "category": "medicine",
       "sourceName": "www.sciencenews.org",
       "sourceUrl": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "Saskemycin, from Saskatchewan soil, jams the bacterial protein factory.",
+      "question": "What makes its binding site unusual?",
+      "options": [
+        "No clinical drug touches that spot",
+        "It is the most crowded site",
+        "It sits outside the cell"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 15,
@@ -181,7 +321,17 @@
       "category": "healthcare",
       "sourceName": "www.newdawn.health",
       "sourceUrl": "https://www.newdawn.health/blog/do-annual-health-checkups-extend-life",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "A Cochrane review pooled trials of invitations to broad health checks.",
+      "question": "What happened to total mortality?",
+      "options": [
+        "It fell clearly",
+        "It was essentially unchanged",
+        "It rose in every trial"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 16,
@@ -193,7 +343,17 @@
       "category": "science",
       "sourceName": "physicsworld.com",
       "sourceUrl": "https://physicsworld.com/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "Nanoclusters weighing more than some proteins met an interferometer.",
+      "question": "What behaviour did they display?",
+      "options": [
+        "Classical particle paths only",
+        "Quantum matter-wave interference",
+        "Spontaneous fission"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 17,
@@ -205,7 +365,17 @@
       "category": "technology",
       "sourceName": "nexuswild.com",
       "sourceUrl": "https://nexuswild.com/news/new-semiconductor-technologies-global-chip-industry/",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "The 2-nanometre chip generation is about architecture, not just size.",
+      "question": "What do its transistors do differently?",
+      "options": [
+        "Stack gates vertically only",
+        "Remove the channel",
+        "Wrap the gate around the channel"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 18,
@@ -217,7 +387,17 @@
       "category": "medicine",
       "sourceName": "www.thelegacybench.com",
       "sourceUrl": "https://www.thelegacybench.com/stories/breakthroughs-of-the-week-17-december-2026",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "One blood draw, many cancers searched for at once, few false alarms.",
+      "question": "What was the catch in Galleri's study?",
+      "options": [
+        "It found only about one in three cancers diagnosed within a year",
+        "Half of results were false positives",
+        "It only works under age 30"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 19,
@@ -229,7 +409,17 @@
       "category": "healthcare",
       "sourceName": "www.fastcompany.com",
       "sourceUrl": "https://www.fastcompany.com/91653214/ai-is-helping-healthcare-strengthen-the-relationship-between-patients-and-care-teams",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "Two health systems handed clinicians' paperwork to AI tools.",
+      "question": "What was the measurable win?",
+      "options": [
+        "More patients per hour",
+        "Documentation time fell sharply",
+        "Fewer clinicians needed"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 20,
@@ -241,7 +431,17 @@
       "category": "science",
       "sourceName": "climate.esa.int",
       "sourceUrl": "https://climate.esa.int/en/news-events/2026-climate-science-headlines-outlined-in-new-report/",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "A climate synthesis warns about crossing a key warming threshold.",
+      "question": "What does overshooting 1.5°C raise the risk of?",
+      "options": [
+        "Irreversible impacts on oceans, glaciers and permafrost",
+        "Cooler winters everywhere",
+        "Slower sea-level rise"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 21,
@@ -253,7 +453,17 @@
       "category": "technology",
       "sourceName": "zot.news",
       "sourceUrl": "https://zot.news/article/week-ai-research-smaller-caches-stronger-checks-7x89x",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "A frozen 9-billion-parameter model was fed a very long input.",
+      "question": "What did researchers manage with its stored context?",
+      "options": [
+        "Doubled it for accuracy",
+        "Cut it 12-fold and still matched or beat the baseline",
+        "Removed it entirely"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 22,
@@ -265,7 +475,17 @@
       "category": "medicine",
       "sourceName": "pharmabiz.com",
       "sourceUrl": "https://pharmabiz.com/NewsDetails.aspx?aid=192642&sid=2",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "In the HIBISCUS trial, a daily pill targeted red-cell sickling.",
+      "question": "How did it affect vaso-occlusive crises?",
+      "options": [
+        "No change versus placebo",
+        "More frequent crises",
+        "27% lower yearly rate, first crisis delayed months"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 23,
@@ -277,7 +497,17 @@
       "category": "healthcare",
       "sourceName": "www.forwardfamilymedicine.com",
       "sourceUrl": "https://www.forwardfamilymedicine.com/blog/preventive-care-worth-it/",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "Some prevention is proven; some is mostly testing for its own sake.",
+      "question": "Which intervention may be prevention's highest value?",
+      "options": [
+        "Treating high blood pressure",
+        "Annual full-body scans",
+        "Broad vitamin panels"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 24,
@@ -289,7 +519,17 @@
       "category": "science",
       "sourceName": "ncas.ac.uk",
       "sourceUrl": "https://ncas.ac.uk/atmospheric-science-in-2026-whats-been-on-our-radar/",
-      "createdAt": "2026-12-18T13:19:53.267Z"
+      "createdAt": "2026-12-18T13:19:53.267Z",
+      "teaser": "Modellers asked how much warming Antarctica's largest ice shelves can take.",
+      "question": "What did they find?",
+      "options": [
+        "No threshold exists",
+        "Critical thresholds could trigger rapid melting",
+        "Melting is already inevitable"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 25,
@@ -301,7 +541,17 @@
       "category": "technology",
       "sourceName": "www.nst.com.my",
       "sourceUrl": "https://www.nst.com.my/amp/opinion/columnists/2026/12/1593771/race-build-stronger-digital-locks",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Today's public-key codes resist conventional computers for millennia.",
+      "question": "Why migrate to post-quantum encryption now?",
+      "options": [
+        "Quantum attacks already happened",
+        "Replacement takes years, and capable machines may arrive soon",
+        "It is cheaper"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 26,
@@ -313,7 +563,17 @@
       "category": "medicine",
       "sourceName": "www.sciencefocus.com",
       "sourceUrl": "https://www.sciencefocus.com/news/this-is-a-game-changer-experts-may-have-just-found-the-key-to-a-cancer-vaccine",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Each vaccine was built around a patient's own tumour mutations.",
+      "question": "What did the personalised mRNA vaccine achieve in melanoma?",
+      "options": [
+        "Cut recurrence or death by 42%",
+        "Replaced surgery entirely",
+        "Worked only in mice"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": true
     },
     {
       "id": 27,
@@ -325,7 +585,17 @@
       "category": "healthcare",
       "sourceName": "www.brightsurf.com",
       "sourceUrl": "https://www.brightsurf.com/news/8X5RENM1/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes.html",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "More than 203,000 adults' diets were split by quality and processing level.",
+      "question": "What mattered more for cardiometabolic risk?",
+      "options": [
+        "Whether foods were ultraprocessed",
+        "Overall diet quality",
+        "Meal timing"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 28,
@@ -337,7 +607,17 @@
       "category": "science",
       "sourceName": "www.chemistryworld.com",
       "sourceUrl": "https://www.chemistryworld.com/news/new-carbon-carbon-coupling-reaction-uses-uv-to-turn-alkenes-into-alkylating-reagents/4024681.article",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Alkenes are abundant building blocks with a carbon–carbon double bond.",
+      "question": "What did UV light and iron do to them?",
+      "options": [
+        "Added across the double bond as usual",
+        "Broke and rebuilt the bond to form new carbon–carbon bonds",
+        "Turned them into gases"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 29,
@@ -349,7 +629,17 @@
       "category": "technology",
       "sourceName": "hkust.edu.hk",
       "sourceUrl": "https://hkust.edu.hk/news/hkust-develops-novel-calcium-ion-battery-technology-enhancing-energy-storage-efficiency-and",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Calcium-ion batteries need electrolytes that move Ca2+ efficiently.",
+      "question": "What gave calcium ions a rapid path?",
+      "options": [
+        "Aligned carbonyl groups in ordered pores",
+        "Liquid metal channels",
+        "Heating the battery"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 30,
@@ -361,7 +651,17 @@
       "category": "medicine",
       "sourceName": "pubmed.ncbi.nlm.nih.gov",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39230773/",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Nearly 21,000 adults aged 50+ were followed for about 15 years.",
+      "question": "How was activity linked to exceptional longevity?",
+      "options": [
+        "No association",
+        "Only elite athletes benefited",
+        "Moderate activity linked to ~56% higher likelihood"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 31,
@@ -373,7 +673,17 @@
       "category": "healthcare",
       "sourceName": "www.sciencealert.com",
       "sourceUrl": "https://www.sciencealert.com/theres-one-thing-almost-all-of-us-should-be-eating-more-of-massive-global-health-study-reveals",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Diets in 204 countries were compared against the intake linked to lowest disease risk.",
+      "question": "What share of adults eat at least 345g of fruit a day?",
+      "options": [
+        "Under 1%",
+        "About 15%",
+        "About 40%"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 32,
@@ -385,7 +695,17 @@
       "category": "science",
       "sourceName": "phys.org",
       "sourceUrl": "https://phys.org/news/2026-11-molecules-scientists-material-physical.pdf",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "One solid material, three different triggers: light, heat, and a scratch.",
+      "question": "How does the solid respond to being scratched?",
+      "options": [
+        "It turns white",
+        "It flashes blue",
+        "It melts"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 33,
@@ -397,7 +717,17 @@
       "category": "technology",
       "sourceName": "link.springer.com",
       "sourceUrl": "https://link.springer.com/article/10.1007/s44503-026-00030-0",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Instead of sitting still, this battery's electrolyte flows through the cell like a circulatory system.",
+      "question": "How much longer did fast-charging cells last with flowing electrolyte?",
+      "options": [
+        "About the same",
+        "Twice as long",
+        "Three times as long"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 34,
@@ -409,7 +739,17 @@
       "category": "medicine",
       "sourceName": "www.steadypractice.me",
       "sourceUrl": "https://www.steadypractice.me/research/longevity",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Longevity research separates how long you live from how long you live well.",
+      "question": "Which goal do interventions achieve more reliably in humans?",
+      "options": [
+        "Raising maximum lifespan",
+        "Extending years in good health",
+        "Slowing ageing to a stop"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 35,
@@ -421,7 +761,17 @@
       "category": "healthcare",
       "sourceName": "www.medscape.com",
       "sourceUrl": "https://www.medscape.com/viewarticle/what-95-000-wrist-trackers-revealed-about-sleep-and-disease-2026a1000z7z",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "Wrist trackers measured sleep in over 95,000 adults, followed for nearly nine years.",
+      "question": "More REM sleep was linked to lower risk across how many conditions?",
+      "options": [
+        "About 8",
+        "About 30",
+        "83"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 36,
@@ -433,7 +783,17 @@
       "category": "science",
       "sourceName": "scibeat.com",
       "sourceUrl": "https://scibeat.com/articles/nasa-spots-earths-ocean-glint-from-10-5-million-miles-away",
-      "createdAt": "2026-12-18T23:53:30.031Z"
+      "createdAt": "2026-12-18T23:53:30.031Z",
+      "teaser": "A spacecraft heading for an asteroid looked back at Earth from millions of miles away.",
+      "question": "What did it detect glinting from Earth?",
+      "options": [
+        "City lights",
+        "Sunlight off the oceans",
+        "Auroras"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 37,
@@ -445,7 +805,17 @@
       "category": "technology",
       "sourceName": "www.cita.ac",
       "sourceUrl": "https://www.cita.ac/blog/how-large-language-models-work/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Every chatbot answer starts as a prediction problem over small pieces of text.",
+      "question": "What is a large language model trained to predict?",
+      "options": [
+        "The next token",
+        "The user's intent",
+        "The correct fact"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 38,
@@ -457,7 +827,17 @@
       "category": "medicine",
       "sourceName": "icwwm.com",
       "sourceUrl": "https://icwwm.com/crispr-gene-editing-explained/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Bacteria store fragments of viral DNA between repeated sequences in their genome.",
+      "question": "What does the Cas9 protein do with that stored fragment?",
+      "options": [
+        "It repairs the virus",
+        "It cuts matching DNA",
+        "It copies the whole genome"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 39,
@@ -469,7 +849,17 @@
       "category": "healthcare",
       "sourceName": "mviiihealth.com",
       "sourceUrl": "https://mviiihealth.com/research/physical-activity/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Pooled studies tracked weekly moderate activity against deaths and disease.",
+      "question": "Beyond the guideline amount, where do the extra gains flatten?",
+      "options": [
+        "Immediately",
+        "At 3–5× the guideline",
+        "They never flatten"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 40,
@@ -481,7 +871,17 @@
       "category": "science",
       "sourceName": "www.sciory.com",
       "sourceUrl": "https://www.sciory.com/blog/natural-selection-explained",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Evolution by natural selection rests on three ordinary facts about populations.",
+      "question": "Which trio does natural selection require?",
+      "options": [
+        "Mutation, drift, isolation",
+        "Variation, inheritance, unequal reproduction",
+        "Competition, predation, climate"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 41,
@@ -493,7 +893,17 @@
       "category": "technology",
       "sourceName": "www.artificialintelligencefutures.com",
       "sourceUrl": "https://www.artificialintelligencefutures.com/how-large-language-models-work.htm",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "GPT-3 had 175 billion adjustable numbers; today's largest models have far more.",
+      "question": "Where does an LLM's knowledge live?",
+      "options": [
+        "In a live database it searches",
+        "In its parameters",
+        "In the prompt"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 42,
@@ -505,7 +915,17 @@
       "category": "medicine",
       "sourceName": "fefe.academy",
       "sourceUrl": "https://fefe.academy/topic/biology-4-e-001-immunity-the-barriers-the-innate-and-the-specific/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Skin is acidic, sweaty and dry — and that is only the first line of defence.",
+      "question": "In what order does immunity deploy its layers?",
+      "options": [
+        "Specific first, barriers last",
+        "Barriers, general alarms, specific defence",
+        "All layers at once"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 43,
@@ -517,7 +937,17 @@
       "category": "healthcare",
       "sourceName": "scienceinsights.org",
       "sourceUrl": "https://scienceinsights.org/what-does-high-blood-pressure-do-to-your-body-2/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Arteries are lined with a thin layer of cells that keeps blood flowing smoothly.",
+      "question": "How does high blood pressure set up plaque?",
+      "options": [
+        "It injures the artery lining",
+        "It thickens the blood",
+        "It narrows veins only"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 44,
@@ -529,7 +959,17 @@
       "category": "science",
       "sourceName": "otabek.dev",
       "sourceUrl": "https://otabek.dev/blog/knowledge-brief-2026-12-12-greenhouse-effect",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Sunlight arrives, warms the ground, and leaves again as heat — but not at the same wavelength.",
+      "question": "Why do greenhouse gases trap heat?",
+      "options": [
+        "They block incoming sunlight",
+        "They absorb outgoing infrared",
+        "They reflect heat from space"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 45,
@@ -541,7 +981,17 @@
       "category": "technology",
       "sourceName": "www.nasa.gov",
       "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2026/03/ignition.pdf",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "NASA's updated Artemis plan added a mission before the next lunar landing attempt.",
+      "question": "What is Artemis III planned to do?",
+      "options": [
+        "Land at the lunar south pole",
+        "Dock with landing systems in Earth orbit",
+        "Orbit the Moon with crew"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 46,
@@ -553,7 +1003,17 @@
       "category": "medicine",
       "sourceName": "www.showmethescience.net",
       "sourceUrl": "https://www.showmethescience.net/how-can-crispr-be-used-to-treat-genetic-diseases-a-mechanism-to-clinic-deep-dive-256e05ed7fa4587612f3",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Casgevy edits blood stem cells rather than fixing the faulty hemoglobin gene directly.",
+      "question": "How does Casgevy treat sickle cell disease?",
+      "options": [
+        "It replaces the gene",
+        "It switches fetal hemoglobin back on",
+        "It removes BCL11A entirely"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 47,
@@ -565,7 +1025,17 @@
       "category": "healthcare",
       "sourceName": "scienceinsights.org",
       "sourceUrl": "https://scienceinsights.org/what-does-high-blood-pressure-mean-for-your-body/",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "A blood-pressure reading's two numbers describe the heart contracting and relaxing.",
+      "question": "Which vessels set much of the resistance to blood flow?",
+      "options": [
+        "The aorta",
+        "Tiny small arteries",
+        "The veins"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 48,
@@ -577,7 +1047,17 @@
       "category": "science",
       "sourceName": "getnovark.com",
       "sourceUrl": "https://getnovark.com/notes/ap/environmental-science/climate-change/greenhouse-effect",
-      "createdAt": "2026-12-19T03:08:06.940Z"
+      "createdAt": "2026-12-19T03:08:06.940Z",
+      "teaser": "Greenhouse gases re-emit part of Earth's outgoing infrared back toward the surface.",
+      "question": "Without the natural greenhouse effect, Earth's average would be about…",
+      "options": [
+        "0°C",
+        "−18°C",
+        "−40°C"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 49,
@@ -589,7 +1069,17 @@
       "category": "technology",
       "sourceName": "signaldrifts.substack.com",
       "sourceUrl": "https://signaldrifts.substack.com/p/ai-research-papers-of-the-week9-dec",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "People made sandwiches alone, in pairs, and alongside a kitchen robot.",
+      "question": "What did the kitchen-robot study show?",
+      "options": [
+        "Robots always sped lunch up",
+        "Coordination can matter as much as skill",
+        "Pairs were slowest"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 50,
@@ -601,7 +1091,17 @@
       "category": "medicine",
       "sourceName": "medicalxpress.com",
       "sourceUrl": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "939 people with previously treated multiple myeloma joined a phase 3 trial of iberdomide.",
+      "question": "How long did patients go without their cancer worsening, vs standard care?",
+      "options": [
+        "About the same",
+        "Twice as long",
+        "Four times as long"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 51,
@@ -613,7 +1113,17 @@
       "category": "healthcare",
       "sourceName": "www.thelegacybench.com",
       "sourceUrl": "https://www.thelegacybench.com/stories/breakthroughs-of-the-week-17-december-2026",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "Sjögren's disease turns the immune system on the glands that make tears and saliva.",
+      "question": "What is ianalumab the first of in the US?",
+      "options": [
+        "A cure for Sjögren's",
+        "A targeted treatment for severe Sjögren's",
+        "An eye-drop therapy"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 52,
@@ -625,7 +1135,17 @@
       "category": "science",
       "sourceName": "www.sflorg.com",
       "sourceUrl": "https://www.sflorg.com/2026/12/wis12192601.html",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "Army ants treat injured nestmates where they fall, not back at a fixed base.",
+      "question": "What does this wound care protect, and by how much?",
+      "options": [
+        "A 32% drop in colony growth",
+        "A 5% drop in foraging",
+        "A 60% drop in queen survival"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 53,
@@ -637,7 +1157,17 @@
       "category": "technology",
       "sourceName": "tbb.ceo",
       "sourceUrl": "https://tbb.ceo/ai/weekly",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "OpenRouter counted quadrillions of tokens across billions of model requests.",
+      "question": "Who now consumes most frontier-model API tokens there?",
+      "options": [
+        "Chatbot users",
+        "Autonomous agents",
+        "Search engines"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 54,
@@ -649,7 +1179,17 @@
       "category": "medicine",
       "sourceName": "medicalxpress.com",
       "sourceUrl": "https://medicalxpress.com/news/2026-12-line-antibodydrug-conjugate-outperforms-chemotherapy.html",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "A phase 3 trial tested sac-TMT in hard-to-treat triple-negative breast cancer.",
+      "question": "How does sac-TMT kill cancer cells?",
+      "options": [
+        "It blocks PD-L1",
+        "TROP-2 guides a cell-killing payload",
+        "It starves the tumour of hormones"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 55,
@@ -661,7 +1201,17 @@
       "category": "healthcare",
       "sourceName": "castbox.fm",
       "sourceUrl": "https://castbox.fm/episode/We-talk-about-this-year%E2%80%99s-best-physics-research-in-our-Top-10-Breakthroughs-of-2026-id1322442-id1033915723?country=us",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "Machine learning is being paired with MRI to read the brain faster and more broadly.",
+      "question": "What did the method map, and how fast?",
+      "options": [
+        "5 biomarkers in an hour",
+        "22 biomarkers in 14 minutes",
+        "100 biomarkers in a day"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 56,
@@ -673,7 +1223,17 @@
       "category": "science",
       "sourceName": "www.nature.com",
       "sourceUrl": "https://www.nature.com/nphys/articles?type=research-briefing",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "CuGeO3 is a long-studied quantum spin-chain compound probed with neutrons.",
+      "question": "What was finally identified in CuGeO3?",
+      "options": [
+        "Superconductivity",
+        "A phase predicted in 1982",
+        "A new element"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 57,
@@ -685,7 +1245,17 @@
       "category": "technology",
       "sourceName": "interestingengineering.com",
       "sourceUrl": "https://interestingengineering.com/innovation/semiconductor-and-computing-breakthroughs-of-2026",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "Intel and ASML moved a new lithography technology into high-volume chip production.",
+      "question": "What does High-NA EUV let chipmakers do?",
+      "options": [
+        "Print finer circuit patterns",
+        "Skip silicon wafers",
+        "Double clock speeds"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 58,
@@ -697,7 +1267,17 @@
       "category": "medicine",
       "sourceName": "www.dietglp.com",
       "sourceUrl": "https://www.dietglp.com/blog/glp-1-clinical-trial-results-2026/",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "Retatrutide is a weekly shot combining GLP-1, GIP and glucagon in one drug.",
+      "question": "How much weight did trial participants lose at 80 weeks on the top dose?",
+      "options": [
+        "About 12%",
+        "About 20%",
+        "28.3%"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": true
     },
     {
       "id": 59,
@@ -709,7 +1289,17 @@
       "category": "healthcare",
       "sourceName": "www.linkedin.com",
       "sourceUrl": "https://www.linkedin.com/pulse/new-anatomy-healthcare-elizaveta-zabrodskaya-r7vpe",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "NVIDIA's CodonFM is an open AI model aimed at the instructions cells follow to make proteins.",
+      "question": "What is CodonFM designed to do?",
+      "options": [
+        "Diagnose rare diseases",
+        "Design protein-making instructions",
+        "Replace clinical trials"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 60,
@@ -721,7 +1311,17 @@
       "category": "science",
       "sourceName": "ncas.ac.uk",
       "sourceUrl": "https://ncas.ac.uk/atmospheric-science-in-2026-whats-been-on-our-radar/",
-      "createdAt": "2026-12-19T23:53:23.469Z"
+      "createdAt": "2026-12-19T23:53:23.469Z",
+      "teaser": "The Global Carbon Budget projected fossil-fuel CO₂ for the year — and a remaining 1.5°C budget.",
+      "question": "How much of the 1.5°C carbon budget was left at current rates?",
+      "options": [
+        "Under four years",
+        "About fifteen years",
+        "About forty years"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 61,
@@ -733,7 +1333,17 @@
       "category": "technology",
       "sourceName": "is.mpg.de",
       "sourceUrl": "https://is.mpg.de/news/faster-than-a-snap-robot-leg-reacts-up-to-1-000-times-faster-than-nature",
-      "createdAt": "2026-12-20T23:51:17.287Z"
+      "createdAt": "2026-12-20T23:51:17.287Z",
+      "teaser": "A bio-inspired robot leg meets a gap or obstacle mid-step, with no time to phone home to a controller.",
+      "question": "How fast can the leg adjust its stiffness?",
+      "options": [
+        "About a tenth of a millisecond",
+        "About a tenth of a second",
+        "About one second"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 62,
@@ -745,7 +1355,17 @@
       "category": "medicine",
       "sourceName": "www.mskcc.org",
       "sourceUrl": "https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026",
-      "createdAt": "2026-12-20T23:51:17.287Z"
+      "createdAt": "2026-12-20T23:51:17.287Z",
+      "teaser": "Metastatic cancer cells can lurk dormant for years, somehow surviving the immune system.",
+      "question": "How do dormant lung cancer cells evade immune attack?",
+      "options": [
+        "They grow a hard shell",
+        "They soften and round up",
+        "They stop producing proteins"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 63,
@@ -757,7 +1377,17 @@
       "category": "healthcare",
       "sourceName": "publichealthwatch.org",
       "sourceUrl": "https://publichealthwatch.org/newsletter/the-watch-oil-and-gas-leaks-threaten-health-of-millions-in-us/",
-      "createdAt": "2026-12-20T23:51:17.287Z"
+      "createdAt": "2026-12-20T23:51:17.287Z",
+      "teaser": "Researchers mapped thousands of major US oil and gas methane releases against where people live and learn.",
+      "question": "How many schools and childcare centres were within three miles of those releases?",
+      "options": [
+        "About 200",
+        "About 900",
+        "More than 2,000"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 64,
@@ -769,7 +1399,17 @@
       "category": "science",
       "sourceName": "read.everyana.com",
       "sourceUrl": "https://read.everyana.com/first-stars-explained-webb-finds-clues-to-the-universes-earliest-suns/",
-      "createdAt": "2026-12-20T23:51:17.287Z"
+      "createdAt": "2026-12-20T23:51:17.287Z",
+      "teaser": "Webb split the light of Hebe, a tiny galaxy seen from the universe's infancy, into a spectrum.",
+      "question": "What did Hebe's spectrum show?",
+      "options": [
+        "Hydrogen and helium, no oxygen or neon",
+        "Plenty of oxygen, no helium",
+        "Mostly carbon and iron"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 65,
@@ -781,7 +1421,17 @@
       "category": "technology",
       "sourceName": "www.techbriefs.com",
       "sourceUrl": "https://www.techbriefs.com/component/content/article/56468-doc-10083",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "MIT's Gleanmer chip lets tiny robots build 3D maps of complex spaces in real time.",
+      "question": "How does Gleanmer represent obstacles?",
+      "options": [
+        "As cubic voxels",
+        "As adaptable ellipsoids",
+        "As flat 2D outlines"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 66,
@@ -793,7 +1443,17 @@
       "category": "medicine",
       "sourceName": "www.sciencedissected.com",
       "sourceUrl": "https://www.sciencedissected.com/2026/09/the-counter-revolution-five.html",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "In chronic myeloid leukaemia, one fusion protein stays permanently switched on, driving cells to divide.",
+      "question": "What does imatinib do to that protein?",
+      "options": [
+        "It destroys the gene encoding it",
+        "It fits inside it and switches it off",
+        "It makes immune cells attack it"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 67,
@@ -805,7 +1465,17 @@
       "category": "healthcare",
       "sourceName": "marlbridge.com",
       "sourceUrl": "https://marlbridge.com/resources/ib-dp-psychology-assessing-treatment-effectiveness/",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "A treatment shines in a carefully controlled trial, then meets ordinary clinical practice.",
+      "question": "What does 'effectiveness' ask that 'efficacy' doesn't?",
+      "options": [
+        "Whether it can work under ideal conditions",
+        "Whether it is cheap enough to fund",
+        "Whether it works in ordinary practice"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 68,
@@ -817,7 +1487,17 @@
       "category": "science",
       "sourceName": "alpha.unb.college",
       "sourceUrl": "https://alpha.unb.college/courses/sci-biology/lesson-06.html",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "A human arm, a bat wing and a whale flipper do very different jobs.",
+      "question": "Why do they share the same underlying bones?",
+      "options": [
+        "They evolved the bones independently",
+        "They descend from a common ancestor",
+        "Similar jobs force identical anatomy"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 69,
@@ -829,7 +1509,17 @@
       "category": "technology",
       "sourceName": "www.egov.mn",
       "sourceUrl": "https://www.egov.mn/en/article/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "Quantinuum's Helios processor ran a fault-tolerant computation with help from an NVIDIA GPU.",
+      "question": "How were its logical qubits encoded?",
+      "options": [
+        "8 logical in 30 physical qubits",
+        "30 logical in 8 physical qubits",
+        "98 logical in 98 physical qubits"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 70,
@@ -841,7 +1531,17 @@
       "category": "medicine",
       "sourceName": "www.sci.news",
       "sourceUrl": "https://www.sci.news/othersciences/neuroscience/human-brain-two-organs-15078.html",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "In mouse embryos, the cells that will form different brain regions can be traced back to their origins.",
+      "question": "What did researchers find about forebrain and hindbrain origins?",
+      "options": [
+        "They come from one shared progenitor",
+        "The hindbrain forms first, then converts",
+        "They come from separate progenitor populations"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 71,
@@ -853,7 +1553,17 @@
       "category": "healthcare",
       "sourceName": "communities.springernature.com",
       "sourceUrl": "https://communities.springernature.com/amp/posts/china-s-health-priorities-are-shifting-the-risks-rising-behind-33-years-of-progress",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "China's disease burden was tracked across 88 risk factors from 1990 to 2023.",
+      "question": "Which risks grew in importance over that period?",
+      "options": [
+        "Environmental risks",
+        "Metabolic risks",
+        "Occupational risks"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 72,
@@ -865,7 +1575,17 @@
       "category": "science",
       "sourceName": "theancientsky.com",
       "sourceUrl": "https://theancientsky.com/space/pristine-galaxy-umpdla1/",
-      "createdAt": "2026-12-20T23:51:17.288Z"
+      "createdAt": "2026-12-20T23:51:17.288Z",
+      "teaser": "Astronomers measured UMP-DLA-1, a galaxy whose light travelled about 12.6 billion years to reach us.",
+      "question": "How rare is carbon there compared with our solar system?",
+      "options": [
+        "About 11 times rarer",
+        "About 110 times rarer",
+        "About 11,000 times rarer"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 73,
@@ -877,7 +1597,17 @@
       "category": "technology",
       "sourceName": "www.originbrief.app",
       "sourceUrl": "https://www.originbrief.app/en/reports/cybersecurity-threats/2026-12-21/weekly",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "A critical firewall flaw was patched, yet attackers who had already got in could remain.",
+      "question": "Why doesn't patching guarantee an attacker is gone?",
+      "options": [
+        "Patches only work on new hardware",
+        "Intruders leave accounts, files or stolen keys behind",
+        "Firewalls cannot be patched remotely"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 74,
@@ -889,7 +1619,17 @@
       "category": "medicine",
       "sourceName": "news.gmj.ge",
       "sourceUrl": "https://news.gmj.ge/topic/longevity/",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Longevity science organises aging research around a framework of interconnected hallmarks.",
+      "question": "How many hallmarks of aging does the framework list?",
+      "options": [
+        "5",
+        "12",
+        "25"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 75,
@@ -901,7 +1641,17 @@
       "category": "healthcare",
       "sourceName": "www.clinicalnutritionjournal.com",
       "sourceUrl": "https://www.clinicalnutritionjournal.com/action/showPdf?pii=S0261-5614%2825%2900018-4",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Thirty-three randomised trials of low-carbohydrate diets were pooled, with mixed-looking results.",
+      "question": "At the 100-gram-per-day level, which measure did NOT significantly improve?",
+      "options": [
+        "Body weight",
+        "Body-fat percentage",
+        "Fat mass"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 76,
@@ -913,7 +1663,17 @@
       "category": "science",
       "sourceName": "www.malaymail.com",
       "sourceUrl": "https://www.malaymail.com/news/life/2025/10/10/solids-full-of-holes-nobel-winning-materials-that-trap-carbon-harvest-water-and-deliver-drugs-explained/194034",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Metal-organic frameworks won the Nobel Prize in Chemistry for their roomy molecular architecture.",
+      "question": "What makes MOFs so versatile?",
+      "options": [
+        "Their dense, solid structure",
+        "Their tiny internal holes do the work",
+        "They dissolve in water"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 77,
@@ -925,7 +1685,17 @@
       "category": "technology",
       "sourceName": "che.ufl.edu",
       "sourceUrl": "https://che.ufl.edu/won-tae-chois-battery-research-marks-a-breakthrough-in-low-cost-energy-storage/",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Redox flow batteries store renewable energy at large scale, but keeping their active molecules apart is tricky.",
+      "question": "How does the emulsion design separate them?",
+      "options": [
+        "In tiny liquid droplets",
+        "Behind a solid wall",
+        "By freezing them"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 78,
@@ -937,7 +1707,17 @@
       "category": "medicine",
       "sourceName": "www.aacr.org",
       "sourceUrl": "https://www.aacr.org/blog/2026/12/18/a-new-shot-at-breast-cancer-how-vaccines-are-moving-from-concept-to-clinic/",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Breast-cancer vaccines train the immune system on targets unique to tumour cells.",
+      "question": "What do interception vaccines target?",
+      "options": [
+        "Established, spreading cancer",
+        "Early precancerous changes",
+        "Infections that cause cancer"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 79,
@@ -949,7 +1729,17 @@
       "category": "healthcare",
       "sourceName": "cuptalks.com",
       "sourceUrl": "https://cuptalks.com/blog/sleep-as-a-multidimensional-biological-pillar-of-health-an-integrative-review-of-metabolic-immunological-neurological-and-psychiatric-evidence",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Sleep research is moving beyond simply counting hours in bed.",
+      "question": "Which sleep trait can predict risk as strongly as, or more than, duration?",
+      "options": [
+        "Sleep regularity",
+        "Dream recall",
+        "Time to fall asleep"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 80,
@@ -961,7 +1751,17 @@
       "category": "science",
       "sourceName": "timesofindia.indiatimes.com",
       "sourceUrl": "https://timesofindia.indiatimes.com/science/scientists-discover-a-hidden-ocean-700-kilometres-beneath-earth-that-may-be-bigger-than-all-oceans/articleshow/129841690.cms",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Seismic research hints at a vast water reservoir some 700 kilometres below Earth's crust.",
+      "question": "In what form is that deep water held?",
+      "options": [
+        "An underground liquid ocean",
+        "Steam in caverns",
+        "Bound inside a mineral's crystal structure"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 81,
@@ -972,8 +1772,18 @@
       "takeaway": "Coat the electrolyte and modify the lithium, and dendrites have a harder time growing.",
       "category": "technology",
       "sourceName": "www.nature.com",
-      "sourceUrl": "https://www.nature.com/subjects/energy-storage/ncomms",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "sourceUrl": "https://www.nature.com/articles/s41467-026-81238-5",
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Solid-state lithium-metal batteries fail when lithium dendrites grow through the electrolyte.",
+      "question": "What pairing suppressed that dendrite growth?",
+      "options": [
+        "Iodine-coated particles plus a modified lithium electrode",
+        "A thicker plastic separator",
+        "Cooling the battery below freezing"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 82,
@@ -985,7 +1795,17 @@
       "category": "medicine",
       "sourceName": "medicalxpress.com",
       "sourceUrl": "https://medicalxpress.com/news/2026-03-cancer-vaccine.pdf",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Cancer vaccines as treatment have been scaling up worldwide in recent years.",
+      "question": "How many such trials were initiated globally in the last three years?",
+      "options": [
+        "About 40",
+        "More than 400",
+        "More than 4,000"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 83,
@@ -997,7 +1817,17 @@
       "category": "healthcare",
       "sourceName": "www.nature.com",
       "sourceUrl": "https://www.nature.com/articles/s41591-024-03155-8.pdf?error=cookies_not_supported&",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Wearable sleep data from thousands of people was linked to their health records over years.",
+      "question": "More REM and deep sleep were associated with what?",
+      "options": [
+        "Higher odds of atrial fibrillation",
+        "No heart-rhythm difference",
+        "Lower odds of atrial fibrillation"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 84,
@@ -1009,7 +1839,17 @@
       "category": "science",
       "sourceName": "www.earth.com",
       "sourceUrl": "https://www.earth.com/earth-science/bits-of-earths-continents-peel-off-into-the-ocean-sparking-volcanoes/",
-      "createdAt": "2026-12-21T23:52:47.606Z"
+      "createdAt": "2026-12-21T23:52:47.606Z",
+      "teaser": "Some mid-ocean islands carry a distinctly continental fingerprint in their lava.",
+      "question": "What could explain that fingerprint?",
+      "options": [
+        "Continental fragments sinking into the mantle",
+        "Ancient rivers flowing under the ocean",
+        "Meteorites rich in continental rock"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 85,
@@ -1021,7 +1861,17 @@
       "category": "technology",
       "sourceName": "phys.org",
       "sourceUrl": "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html",
-      "createdAt": "2026-12-22T23:52:51.388Z"
+      "createdAt": "2026-12-22T23:52:51.388Z",
+      "teaser": "SERENE is a concept to fetch a sample from Enceladus without inventing every part from scratch.",
+      "question": "What does the concept piggyback on?",
+      "options": [
+        "A lunar fission reactor and Starship refuelling",
+        "Solar sails and ion thrusters only",
+        "A crewed Mars ship"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 86,
@@ -1033,7 +1883,17 @@
       "category": "medicine",
       "sourceName": "icwwm.com",
       "sourceUrl": "https://icwwm.com/crispr-gene-editing-explained/",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "An infant had a mutation no one else in the world was known to have.",
+      "question": "How long did diagnosis to CRISPR treatment infusion take?",
+      "options": [
+        "Six weeks",
+        "Six months",
+        "Six years"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": true
     },
     {
       "id": 87,
@@ -1045,7 +1905,17 @@
       "category": "healthcare",
       "sourceName": "www.verjer.app",
       "sourceUrl": "https://www.verjer.app/learn/exercise-and-health",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "Active people tend to be healthier, but they may differ from inactive people in many other ways.",
+      "question": "Which study design can test whether exercise causes the benefit?",
+      "options": [
+        "Cohort studies",
+        "Case reports",
+        "Randomized trials"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 88,
@@ -1057,7 +1927,17 @@
       "category": "science",
       "sourceName": "www.quantumeducation.cn",
       "sourceUrl": "https://www.quantumeducation.cn/blog/ib/ib-physics-greenhouse-effect-stefan-boltzmann-albedo",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "The Stefan-Boltzmann law links a black body's temperature to the power it radiates.",
+      "question": "If absolute temperature doubles, radiated power rises by how much?",
+      "options": [
+        "2 times",
+        "4 times",
+        "16 times"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 89,
@@ -1069,7 +1949,17 @@
       "category": "technology",
       "sourceName": "read.everyana.com",
       "sourceUrl": "https://read.everyana.com/space-tech-explained-nasa-backs-11-bold-ideas-for-future-missions/",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "NASA's NIAC programme funds far-fetched space ideas through staged phases.",
+      "question": "What happens to most NIAC ideas?",
+      "options": [
+        "They fly as designed",
+        "They never fly whole, but prove useful pieces",
+        "They become crewed missions"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 90,
@@ -1081,7 +1971,17 @@
       "category": "medicine",
       "sourceName": "www.showmethescience.net",
       "sourceUrl": "https://www.showmethescience.net/how-can-crispr-be-used-to-treat-genetic-diseases-a-mechanism-to-clinic-deep-dive-256e05ed7fa4587612f3",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "CRISPR's Cas protein scans DNA holding a short guide RNA, looking for its target.",
+      "question": "Besides the guide match, what else must Cas find?",
+      "options": [
+        "A PAM sequence beside the target",
+        "A second guide RNA",
+        "A broken DNA strand"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 91,
@@ -1093,7 +1993,17 @@
       "category": "healthcare",
       "sourceName": "scienceinsights.org",
       "sourceUrl": "https://scienceinsights.org/what-does-high-blood-pressure-mean-for-your-body/",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "A cuff reading gives two numbers, like 120 over 80.",
+      "question": "What does the lower number, diastolic pressure, measure?",
+      "options": [
+        "Pressure during the heartbeat’s push",
+        "Pressure while the heart refills between beats",
+        "Pressure in the veins"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 92,
@@ -1105,7 +2015,17 @@
       "category": "science",
       "sourceName": "scienceaplusedu.com",
       "sourceUrl": "https://scienceaplusedu.com/biology/natural-selection-revision/natural-selection-lesson.php",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "A weightlifter builds bigger muscles during their lifetime.",
+      "question": "Can natural selection act on a trait acquired during life?",
+      "options": [
+        "Yes, if it helps survival",
+        "Yes, after enough generations",
+        "Only if the variation behind it can be inherited"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 93,
@@ -1117,7 +2037,17 @@
       "category": "technology",
       "sourceName": "hipalab.com",
       "sourceUrl": "https://hipalab.com/learn/llm-explorer",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "Before a language model reads your sentence, it is chopped into pieces.",
+      "question": "How does byte-pair encoding build its vocabulary?",
+      "options": [
+        "By merging the most frequent neighbouring pieces, repeatedly",
+        "By splitting every word into single letters",
+        "By using a dictionary of whole words only"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 94,
@@ -1129,7 +2059,17 @@
       "category": "medicine",
       "sourceName": "www.cell.com",
       "sourceUrl": "https://www.cell.com/cell-reports-medicine/abstract/S2666-3791(25)00532-4",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "Gene editing used to mostly mean switching a gene off.",
+      "question": "What is holding back the newer, more precise editing tools?",
+      "options": [
+        "Delivery, specificity and long-term safety",
+        "They cannot change DNA at all",
+        "They only work in plants"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 95,
@@ -1141,7 +2081,17 @@
       "category": "healthcare",
       "sourceName": "evidohealth.com",
       "sourceUrl": "https://evidohealth.com/lifestyle/exercise-benefits",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "BDNF is a growth factor that supports new neurons in the hippocampus.",
+      "question": "What is described as the strongest natural stimulus for BDNF?",
+      "options": [
+        "Aerobic exercise",
+        "Deep sleep",
+        "Fasting"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 96,
@@ -1153,7 +2103,17 @@
       "category": "science",
       "sourceName": "getnovark.com",
       "sourceUrl": "https://getnovark.com/notes/ap/environmental-science/climate-change/greenhouse-effect",
-      "createdAt": "2026-12-22T23:52:51.389Z"
+      "createdAt": "2026-12-22T23:52:51.389Z",
+      "teaser": "Earth’s natural greenhouse effect already keeps the planet warm.",
+      "question": "How do human-added gases cause warming?",
+      "options": [
+        "They create an entirely new mechanism",
+        "They strengthen the existing greenhouse effect",
+        "They block sunlight from leaving the Sun"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 97,
@@ -1165,7 +2125,17 @@
       "category": "technology",
       "sourceName": "thesequence.substack.com",
       "sourceUrl": "https://thesequence.substack.com/p/the-sequence-radar-the-week-ai-stopped",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "A voice assistant can have the right words ready.",
+      "question": "What else must conversational AI learn to get right?",
+      "options": [
+        "Speaking as fast as possible",
+        "Using a more human accent",
+        "Knowing whether now is the moment to speak"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 98,
@@ -1177,7 +2147,17 @@
       "category": "medicine",
       "sourceName": "medicalxpress.com",
       "sourceUrl": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Huntington’s disease affects the nervous system, which is hard to deliver drugs into.",
+      "question": "Where does this therapy get manufactured inside the body?",
+      "options": [
+        "In the liver",
+        "In the spinal cord",
+        "In the bone marrow"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 99,
@@ -1189,7 +2169,17 @@
       "category": "healthcare",
       "sourceName": "news.emory.edu",
       "sourceUrl": "https://news.emory.edu/features/2026/12/how-AI-is-improving-healthcare",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Eye photos and mammograms are already collected routinely.",
+      "question": "What is missing before claims that these images predict other diseases can be trusted?",
+      "options": [
+        "More storage",
+        "Bigger cameras",
+        "Measured accuracy data"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 100,
@@ -1201,7 +2191,17 @@
       "category": "science",
       "sourceName": "www.academicjobs.com",
       "sourceUrl": "https://www.academicjobs.com/research-publication-news/trending-research-and-science-news-today-30656",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "The Bd meson lives for about a trillionth of a second.",
+      "question": "How rarely does it decay into two muons?",
+      "options": [
+        "About once in a million decays",
+        "About once in ten billion decays",
+        "About half the time"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 101,
@@ -1213,7 +2213,17 @@
       "category": "technology",
       "sourceName": "svrnsys.com",
       "sourceUrl": "https://svrnsys.com/ai",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "A speech-deepfake detector can ace its own test set.",
+      "question": "What should a detector really be judged on?",
+      "options": [
+        "Unseen generators, languages and channels",
+        "Voices from its training data",
+        "How fast it runs"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 102,
@@ -1225,7 +2235,17 @@
       "category": "medicine",
       "sourceName": "english.news.cn",
       "sourceUrl": "https://english.news.cn/20261222/f48196605ff34b01bbe79684a54554fa/c.html",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Some cancer cells slip out of step while reading genetic instructions.",
+      "question": "What does the FAST approach do with that error?",
+      "options": [
+        "Repairs it",
+        "Turns it into a kill signal for the cell",
+        "Ignores it"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 103,
@@ -1237,7 +2257,17 @@
       "category": "healthcare",
       "sourceName": "leodoc24.ai",
       "sourceUrl": "https://leodoc24.ai/en/encyclopedia/prevention/preventive-checkups",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Screening is offered to people who appear healthy.",
+      "question": "What does a positive screening result actually mean?",
+      "options": [
+        "Higher chance — further tests make the diagnosis",
+        "Disease is confirmed",
+        "Treatment should start immediately"
+      ],
+      "answer": 0,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 104,
@@ -1249,7 +2279,17 @@
       "category": "science",
       "sourceName": "physicsworld.com",
       "sourceUrl": "https://physicsworld.com/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Sodium clusters can be heavier than some proteins.",
+      "question": "What wave-like behaviour did clusters of up to 10,000 atoms still show?",
+      "options": [
+        "Quantum interference",
+        "Superconductivity",
+        "Radioactive decay"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 105,
@@ -1261,7 +2301,17 @@
       "category": "technology",
       "sourceName": "setr.stanford.edu",
       "sourceUrl": "https://setr.stanford.edu/technology/semiconductors/2026?page=6",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "AI needs ever more computing power from the most advanced chips.",
+      "question": "How much of advanced-chip manufacturing did one company control in 2024?",
+      "options": [
+        "About 30%",
+        "About 60%",
+        "About 90%"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 106,
@@ -1273,7 +2323,17 @@
       "category": "medicine",
       "sourceName": "healthandfamily.in",
       "sourceUrl": "https://healthandfamily.in/microscopic-traps-may-help-existing-antibiotics-break-through-drug-resistant-bacteria/",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "Resistant bacteria wear protective armour against antibiotics.",
+      "question": "What happened when engineered peptides weakened that armour?",
+      "options": [
+        "Nothing changed",
+        "The bacteria became fully resistant",
+        "Existing antibiotics worked at about half the usual experimental dose"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 107,
@@ -1285,7 +2345,17 @@
       "category": "healthcare",
       "sourceName": "online.sunderland.ac.uk",
       "sourceUrl": "https://online.sunderland.ac.uk/blogs/how-innovation-in-healthcare-can-improve-patient-care/",
-      "createdAt": "2026-12-24T00:16:07.797Z"
+      "createdAt": "2026-12-24T00:16:07.797Z",
+      "teaser": "A hospital redesigns how patients flow through a clinic, with no new device.",
+      "question": "Can that count as healthcare innovation?",
+      "options": [
+        "No — innovation means a new product",
+        "Yes, if care becomes safer, more effective or easier to access",
+        "Only if it is patented"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 108,
@@ -1296,8 +2366,18 @@
       "takeaway": "Nitrogen isotopes in trapped Antarctic air reveal climate changes water isotopes do not capture.",
       "category": "science",
       "sourceName": "www.nature.com",
-      "sourceUrl": "https://www.nature.com/subjects/climate-sciences/ncomms",
-      "createdAt": "2026-12-24T00:16:07.798Z"
+      "sourceUrl": "https://www.nature.com/articles/s41467-026-77003-3",
+      "createdAt": "2026-12-24T00:16:07.798Z",
+      "teaser": "Antarctic ice traps bubbles of ancient air.",
+      "question": "What does the nitrogen signal in that air reveal that water isotopes miss?",
+      "options": [
+        "Ancient ocean currents",
+        "Past temperature and snow accumulation",
+        "Volcanic eruptions only"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 109,
@@ -1309,7 +2389,17 @@
       "category": "technology",
       "sourceName": "www.ieee-ras.org",
       "sourceUrl": "https://www.ieee-ras.org/news/ping-pong-robot-is-a-breakthrough-for-humanoids/",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Earlier ping-pong robot champions relied on external tracking systems.",
+      "question": "What does the SMASH robot use to see the game?",
+      "options": [
+        "Cameras mounted around the room",
+        "Only cameras it carries itself",
+        "A human operator"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 110,
@@ -1321,7 +2411,17 @@
       "category": "medicine",
       "sourceName": "mcgovern.mit.edu",
       "sourceUrl": "https://mcgovern.mit.edu/2026/12/23/study-may-explain-how-the-adult-brain-can-learn-new-information-quickly/",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Learning depends on synapses changing strength.",
+      "question": "How fast can the adult neocortex change its connections?",
+      "options": [
+        "Only over years",
+        "It cannot change at all",
+        "Quickly — more like the hippocampus than expected"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 111,
@@ -1333,7 +2433,17 @@
       "category": "healthcare",
       "sourceName": "www.gosh.nhs.uk",
       "sourceUrl": "https://www.gosh.nhs.uk/news/pandemic-project-creates-most-complete-ever-picture-of-a-nations-health/",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "England built a national atlas of more than 4,200 rare conditions.",
+      "question": "Together, roughly what share of England did rare diseases affect?",
+      "options": [
+        "About 1 in 100 people",
+        "About 1 in 20 people",
+        "Nearly 1 in 5 people"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 112,
@@ -1345,7 +2455,17 @@
       "category": "science",
       "sourceName": "physics.mit.edu",
       "sourceUrl": "https://physics.mit.edu/news/black-hole-star-discovery-named-among-mits-top-10-of-2026/",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "MoM-BH*-1 looks like an enormous star but emits far more energy than fusion explains.",
+      "question": "What may it actually be?",
+      "options": [
+        "A black hole wrapped in hydrogen",
+        "Two stars colliding",
+        "A very young galaxy"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 113,
@@ -1357,7 +2477,17 @@
       "category": "technology",
       "sourceName": "www.techbriefs.com",
       "sourceUrl": "https://www.Techbriefs.com/component/content/article/56468-doc-10083",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "FORTE is a soft robot hand with air channels inside its fingers.",
+      "question": "How does it feel an object starting to slip?",
+      "options": [
+        "The object gets warmer",
+        "Cameras watch the object",
+        "Slipping changes the air pressure in its fingers"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 114,
@@ -1369,7 +2499,17 @@
       "category": "medicine",
       "sourceName": "www.newscientist.com",
       "sourceUrl": "https://www.newscientist.com/article/2591348-a-revolutionary-way-of-targeting-tumours-could-beat-even-the-worst-cancers/",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Two tumours in the same organ can behave very differently.",
+      "question": "What does precision oncology target?",
+      "options": [
+        "The gene mutation driving the tumour",
+        "The organ where the tumour began",
+        "The largest tumour first"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 115,
@@ -1381,7 +2521,17 @@
       "category": "healthcare",
       "sourceName": "www.brightsurf.com",
       "sourceUrl": "https://www.brightsurf.com/topics/health-and-medicine/human-health/public-health",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Waking from a nap happens in stages.",
+      "question": "Which recovers first after a nap?",
+      "options": [
+        "Performance, within a minute",
+        "Frontal brain activity, in 2–3 minutes — performance takes about 6",
+        "Both at exactly the same time"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 116,
@@ -1393,7 +2543,17 @@
       "category": "science",
       "sourceName": "www.sciencedaily.com",
       "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "The planet TOI-2535 b seemed to disappear from view.",
+      "question": "What actually happened to it?",
+      "options": [
+        "A neighbouring planet tilted its orbit out of our line of sight",
+        "It was destroyed",
+        "It moved behind its star permanently"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 117,
@@ -1405,7 +2565,17 @@
       "category": "technology",
       "sourceName": "www.egov.mn",
       "sourceUrl": "https://www.egov.mn/en/article/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Sparrow Quantum built a semiconductor chip with a single electron inside.",
+      "question": "What did that one electron produce?",
+      "options": [
+        "Entangled photons on demand",
+        "A miniature laser beam",
+        "Radio waves"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 118,
@@ -1417,7 +2587,17 @@
       "category": "medicine",
       "sourceName": "www.channelnewsasia.com",
       "sourceUrl": "https://www.channelnewsasia.com/media-release/cityuhk-neuroscientist-crack-code-brain-multitasking-uncovering-neural-mechanisms-behind-cognitive-bottlenecks-6359896",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Mice were studied while handling two tasks at once.",
+      "question": "How did their brains multitask?",
+      "options": [
+        "By coordinating and separating cortical activity",
+        "By doing both tasks completely independently",
+        "By switching the second task off"
+      ],
+      "answer": 0,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 119,
@@ -1429,7 +2609,17 @@
       "category": "healthcare",
       "sourceName": "www.brightsurf.com",
       "sourceUrl": "https://www.brightsurf.com/source/harvard-th-chan-school-of-public-health",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Men with nonmetastatic prostate cancer were followed for survival.",
+      "question": "Swapping animal fat for plant-based fat was linked to what?",
+      "options": [
+        "Higher mortality",
+        "Lower mortality",
+        "No difference at all"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 120,
@@ -1441,7 +2631,17 @@
       "category": "science",
       "sourceName": "www.accessscience.com",
       "sourceUrl": "https://www.accessscience.com/content/article/a475150",
-      "createdAt": "2026-12-24T22:50:46.261Z"
+      "createdAt": "2026-12-24T22:50:46.261Z",
+      "teaser": "Evolution has two broad patterns: anagenesis and cladogenesis.",
+      "question": "What is cladogenesis?",
+      "options": [
+        "One lineage changing over time",
+        "A species going extinct",
+        "One lineage branching into two or more"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 121,
@@ -1453,7 +2653,17 @@
       "category": "technology",
       "sourceName": "www.pib.gov.in",
       "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353309&reg=3&lang=1",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "Heat, pressure and pulsed current, applied all at once to a lithium-ion cathode material.",
+      "question": "A battery material that took ~17 hours to make now takes how long?",
+      "options": [
+        "About 1 hour",
+        "About 6 hours",
+        "About 12 hours"
+      ],
+      "answer": 0,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 122,
@@ -1465,7 +2675,17 @@
       "category": "medicine",
       "sourceName": "www.aljazeera.com",
       "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "First jabs have been given in Bunia, in the DRC’s Ituri province.",
+      "question": "Does the DRC now have a licensed vaccine for Bundibugyo Ebola?",
+      "options": [
+        "Yes, fully licensed",
+        "No — a candidate is in trials",
+        "Only a licensed treatment"
+      ],
+      "answer": 1,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 123,
@@ -1477,7 +2697,17 @@
       "category": "healthcare",
       "sourceName": "fitandwell.in",
       "sourceUrl": "https://fitandwell.in/new-nutrition-research/",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "Two analyses, one question: is it the nutrients, or the processing itself?",
+      "question": "After adjusting for nutrient quality, did ultra-processed food still track worse health markers?",
+      "options": [
+        "No, the link vanished",
+        "It reversed",
+        "Yes, it remained"
+      ],
+      "answer": 2,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 124,
@@ -1489,7 +2719,17 @@
       "category": "science",
       "sourceName": "www.intelligentliving.co",
       "sourceUrl": "https://www.intelligentliving.co/plastic-made-from-air-hardens-impact/",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "It forms in seconds and stiffens when struck — and its main ingredient is a gas.",
+      "question": "A new plastic is built from CO₂. What can it turn into at the end of its life?",
+      "options": [
+        "Microplastics",
+        "Limestone’s main ingredient",
+        "Carbon dioxide gas"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": true
     },
     {
       "id": 125,
@@ -1500,8 +2740,18 @@
       "takeaway": "Changing a polymer's molecular shape can help it store more energy at 250°C.",
       "category": "technology",
       "sourceName": "www.nature.com",
-      "sourceUrl": "https://www.nature.com/subjects/energy-storage/ncomms",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "sourceUrl": "https://www.nature.com/articles/s41467-026-81257-2",
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "The trick was reshaping the polymer’s molecules to strengthen polarization.",
+      "question": "At what temperature did this polymer still store energy efficiently?",
+      "options": [
+        "100°C",
+        "180°C",
+        "250°C"
+      ],
+      "answer": 2,
+      "set": "Energy & materials",
+      "rare": false
     },
     {
       "id": 126,
@@ -1513,7 +2763,17 @@
       "category": "medicine",
       "sourceName": "www.youtube.com",
       "sourceUrl": "https://www.youtube.com/watch?v=KxJfb1ADPWE",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "Hundreds of proteins in a single blood draw, measured in more than 52,000 people.",
+      "question": "How much higher was mortality in the highest-risk blood-protein pattern?",
+      "options": [
+        "About the same",
+        "About 1.5× higher",
+        "About 3× higher"
+      ],
+      "answer": 2,
+      "set": "Outbreaks & risk",
+      "rare": false
     },
     {
       "id": 127,
@@ -1525,7 +2785,17 @@
       "category": "healthcare",
       "sourceName": "www.thehealthnews.org",
       "sourceUrl": "https://www.thehealthnews.org/nutrition/low-fruit-intake-global-disease-burden-2026/",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "A 204-country analysis weighed dietary excesses against foods people miss.",
+      "question": "Which carried the largest estimated dietary burden worldwide?",
+      "options": [
+        "Excess sodium",
+        "Too little fruit",
+        "Too few whole grains"
+      ],
+      "answer": 1,
+      "set": "Food & health",
+      "rare": false
     },
     {
       "id": 128,
@@ -1537,7 +2807,17 @@
       "category": "science",
       "sourceName": "www.materials.ucsb.edu",
       "sourceUrl": "https://www.materials.ucsb.edu/news/next-breakthrough-material-being-created-now",
-      "createdAt": "2026-12-25T23:15:02.309Z"
+      "createdAt": "2026-12-25T23:15:02.309Z",
+      "teaser": "Semiconductors, catalysts, photovoltaics, batteries — their key materials often arrive decades late.",
+      "question": "Where do most materials breakthroughs actually start?",
+      "options": [
+        "A brand-new compound",
+        "An old, known compound",
+        "An AI-designed molecule"
+      ],
+      "answer": 1,
+      "set": "Energy & materials",
+      "rare": false
     }
   ]
 }
