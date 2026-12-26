@@ -332,7 +332,7 @@
   }
   deckEl.addEventListener('pointerdown', function (e) {
     var card = e.target.closest('.flash-card');
-    if (!card || e.target.closest('button,a')) return;
+    if (!card || e.target.closest('button,a,.flash-back-scroll')) return;
     drag = { card: card, x: e.clientX, y: e.clientY, base: card.classList.contains('flipped') ? 180 : 0, moved: false, flipping: false, angle: 0 };
     tilt(card, e);
   });

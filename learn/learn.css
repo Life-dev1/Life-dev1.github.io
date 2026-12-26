@@ -243,3 +243,6 @@
   .flash-back-scroll{line-height:1.5}
   .flash-btn{min-height:42px}
 }
+
+/* Inner card text must scroll under the finger, not feed the deck swipe */
+.flash-back-scroll,.flash-front-main{touch-action:pan-y;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
