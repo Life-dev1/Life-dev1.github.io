@@ -310,8 +310,8 @@
   var list = document.getElementById('flash-archive-list');
   list.innerHTML = days.map(function (day) {
     var n = cards.filter(function (c) { return c.day === day; }).length;
-    var label = day === todayDay ? 'Today · ' + byId[deckCards.length ? cards.find(function (c) { return c.day === day; }).id : 0].date
-      : cards.find(function (c) { return c.day === day; }).date;
+    var first = cards.find(function (c) { return c.day === day; });
+    var label = (day === todayDay ? 'Today · ' : '') + first.date;
     return '<button type="button" class="flash-archive-item" data-day="' + day + '"><strong>' + esc(label) + '</strong><span>' + n + ' cards</span></button>';
   }).join('');
   document.getElementById('flash-archive-btn').addEventListener('click', function () { overlay.hidden = false; });
