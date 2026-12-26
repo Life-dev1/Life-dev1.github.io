@@ -260,6 +260,8 @@
       (currentDay !== todayDay ? '<button type="button" class="flash-btn primary" id="flash-today-btn">Back to today</button>' : '') +
       '</div></div></section>';
     deckEl.scrollTop = 0;
+    var app = document.querySelector('.flash-app');
+    if (app) window.scrollTo(0, app.offsetTop - 64);
     updateProgress(0);
     updateDone();
   }
@@ -314,7 +316,7 @@
     var label = (day === todayDay ? 'Today · ' : '') + first.date;
     return '<button type="button" class="flash-archive-item" data-day="' + day + '"><strong>' + esc(label) + '</strong><span>' + n + ' cards</span></button>';
   }).join('');
-  document.getElementById('flash-archive-btn').addEventListener('click', function () { overlay.hidden = false; });
+  document.getElementById('flash-archive-btn').addEventListener('click', function () { overlay.hidden = false; overlay.querySelector('.flash-sheet').scrollTop = 0; });
   document.getElementById('flash-archive-close').addEventListener('click', function () { overlay.hidden = true; });
   overlay.addEventListener('click', function (e) {
     var item = e.target.closest('[data-day]');
@@ -367,7 +369,7 @@
     if (suppressClick) return;
     if (e.target.closest('a')) return;
     if (e.target.id === 'flash-restart-btn') { buzz(10); goTo(0); return; }
-    if (e.target.id === 'flash-browse-btn') { overlay.hidden = false; return; }
+    if (e.target.id === 'flash-browse-btn') { overlay.hidden = false; overlay.querySelector('.flash-sheet').scrollTop = 0; return; }
     if (e.target.id === 'flash-today-btn') { renderDeck(todayDay); return; }
     if (e.target.id === 'flash-review-btn') {
       var m = missed(); if (!m.length) return;
