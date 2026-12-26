@@ -1442,6 +1442,102 @@
       "sourceName": "www.accessscience.com",
       "sourceUrl": "https://www.accessscience.com/content/article/a475150",
       "createdAt": "2026-12-24T22:50:46.261Z"
+    },
+    {
+      "id": 121,
+      "title": "Spark plasma sintering packs battery cathode material faster",
+      "hook": "A one-hour process nearly doubled the packing density of a widely used lithium-ion cathode material.",
+      "body": "Lithium iron phosphate, or LFP, is a widely used cathode material for lithium-ion batteries; the cathode is one of the battery's two electrodes. Researchers at ARCI in Hyderabad tested spark plasma sintering, or SPS, as an alternative way to make it. SPS combines pulsed electrical current, heat and applied pressure to accelerate formation of the material. It cut processing time from approximately 17 hours to just one hour. The resulting carbon-coated LFP had a tap density—how tightly the powder packs—of 1.60 grams per cubic centimetre, compared with 0.83 for conventionally synthesised LFP, while retaining good electrochemical performance.",
+      "whyItMatters": "A faster route to denser cathode material could help make electric mobility and energy storage more efficient, if the demonstrated process can be scaled successfully.",
+      "takeaway": "Heat, pressure and pulsed current made denser LFP in one hour instead of about seventeen.",
+      "category": "technology",
+      "sourceName": "www.pib.gov.in",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353309&reg=3&lang=1",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 122,
+      "title": "A Bundibugyo Ebola vaccine enters human trials in the DRC",
+      "hook": "There are still no licensed vaccines or treatments for this Ebola strain, so the trial is testing a candidate, not deploying a proven shield.",
+      "body": "Bundibugyo is a rare strain of Ebola virus, and the Democratic Republic of the Congo declared an outbreak of it in May. The outbreak is described as the country's worst, with more than 6,000 deaths among more than 12,200 detected cases, and there are no licensed vaccines or treatments for this strain. Health aid workers in Bunia, in Ituri province, have now given the first jabs in trials of ChAdOx1 BDBV, a vaccine candidate developed by the Oxford Vaccine Group with the Serum Institute of India specifically to protect against Bundibugyo. This is a trial of an unlicensed candidate, not proof that it works; another vaccine is expected to enter trials soon.",
+      "whyItMatters": "Because no licensed option exists for Bundibugyo, establishing whether this candidate protects people could materially change how future outbreaks are fought.",
+      "takeaway": "Bundibugyo Ebola has a vaccine candidate in human trials, but not yet a licensed vaccine.",
+      "category": "medicine",
+      "sourceName": "www.aljazeera.com",
+      "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 123,
+      "title": "Ultra-processed food risk may involve processing itself",
+      "hook": "The concern is not only poor nutrients: health markers worsened as these foods supplied more calories, even after nutrient quality was taken into account.",
+      "body": "A 2026 review in the European Heart Journal found that the highest consumers of ultra-processed food faced up to 19% greater risk of heart disease and as much as 65% higher risk of cardiovascular death than the lowest consumers. A separate Tufts University analysis of nearly 48,000 American adults found worse cardiometabolic markers—measurements related to heart and metabolic health—for every 10% rise in calories from these foods. Importantly, that pattern remained even after adjusting for nutrient quality. Together, the findings suggest processing itself, not only poor nutrients, may be part of the problem, although these results describe associations rather than proving that processing caused the outcomes.",
+      "whyItMatters": "If processing contributes independently, improving a food's nutrient profile alone may not remove all the risk associated with eating large amounts of it.",
+      "takeaway": "For ultra-processed food, what was done to it may matter as well as what is in it.",
+      "category": "healthcare",
+      "sourceName": "fitandwell.in",
+      "sourceUrl": "https://fitandwell.in/new-nutrition-research/",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 124,
+      "title": "Carbon dioxide becomes a building block of a new plastic",
+      "hook": "The material forms in seconds in pure CO2, stiffens when struck, and can end as limestone's main ingredient.",
+      "body": "Conventional plastics are long molecular chains welded together by strong covalent bonds, which makes them hard to take apart. A team at RIKEN and the University of Tokyo, led by Takuzo Aida, reported a different kind of material that uses carbon dioxide as one of its own building blocks. In pure carbon dioxide, it forms within seconds. It also stiffens for a moment when struck hard. At the end of its life, it can be dissolved in a lime bath, so the captured carbon settles out as calcium carbonate, the main ingredient of limestone.",
+      "whyItMatters": "This laboratory demonstration shows carbon dioxide can be a structural ingredient in a plastic and later be converted into carbonate, rather than merely being captured and stored elsewhere.",
+      "takeaway": "In this plastic, CO2 is not attached afterwards; it is part of the material itself.",
+      "category": "science",
+      "sourceName": "www.intelligentliving.co",
+      "sourceUrl": "https://www.intelligentliving.co/plastic-made-from-air-hardens-impact/",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 125,
+      "title": "A polyimide dielectric stores energy at 250°C",
+      "hook": "The challenge is keeping energy density high without losing too much energy through electrical conduction at high temperature.",
+      "body": "Dielectrics are insulating materials used to store energy in an electric field, and high-temperature polymer dielectrics with high energy density and low loss are important for power electronics. Polyimides are one such polymer family, but they have been limited by high conduction loss—energy leaking away through unwanted electrical conduction—and insufficient dipolar polarization, meaning their molecular dipoles do not align strongly enough to store charge effectively. Researchers used conformation-induced dipole polarization engineering, adjusting molecular shape to strengthen that polarization. The resulting polyimide dielectric reached 4.68 joules per cubic centimetre at 250°C, with efficiency above 90% and stability over 200,000 cycles.",
+      "whyItMatters": "Materials that retain high efficiency at such temperatures could improve power electronics that need compact, durable energy storage under demanding thermal conditions.",
+      "takeaway": "Changing a polymer's molecular shape can help it store more energy at 250°C.",
+      "category": "technology",
+      "sourceName": "www.nature.com",
+      "sourceUrl": "https://www.nature.com/subjects/energy-storage/ncomms",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 126,
+      "title": "Blood-protein signatures tracked frailty and mortality risk",
+      "hook": "In more than 52,000 people, the highest-risk protein pattern carried about three times the all-cause mortality of the lowest.",
+      "body": "Researchers identified two plasma-protein signatures—patterns made from 289 and 374 proteins in the liquid part of blood—that tracked frailty in more than 52,000 UK Biobank participants. People in the highest third had about three times the all-cause mortality of those in the lowest third, and three to six times the cardiovascular or respiratory mortality. The signatures' 10-year AUCs, a measure of how well they distinguished later outcomes, ranged from 0.75 to 0.86. This was observational and based on a single blood draw, so it is an early warning signal, not proof that changing those proteins would change risk.",
+      "whyItMatters": "A measurable blood signature could eventually help identify people at high risk earlier, but it would first need to prove useful beyond prediction alone.",
+      "takeaway": "Frailty may leave a measurable fingerprint in hundreds of blood proteins.",
+      "category": "medicine",
+      "sourceName": "www.youtube.com",
+      "sourceUrl": "https://www.youtube.com/watch?v=KxJfb1ADPWE",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 127,
+      "title": "Too little fruit carried the largest estimated dietary burden",
+      "hook": "In a 204-country analysis, low fruit intake ranked ahead of excess sodium and too few whole grains for lost healthy years.",
+      "body": "The Global Burden of Disease dietary analysis covered 204 countries and territories from 1990 to 2023 and focused here on adults aged 25 and over. It used comparative risk assessment: researchers compared disease burden at observed intakes with a modelled intake associated with the least health loss, accounting for age, sex, place and time. For 2023, too little fruit had the highest central estimate, at 47.9 million disability-adjusted life years—years of healthy life lost—though the uncertainty interval was wide, from 18.0 to 75.8 million. Excess sodium followed at 38.3 million. This was modelling, not a trial assigning people diets.",
+      "whyItMatters": "Public-health priorities may need to emphasise adding missing foods such as fruit, not only cutting harmful excesses such as sodium, while recognising the estimates are uncertain.",
+      "takeaway": "Globally, missing fruit may cost more healthy years than excess sodium.",
+      "category": "healthcare",
+      "sourceName": "www.thehealthnews.org",
+      "sourceUrl": "https://www.thehealthnews.org/nutrition/low-fruit-intake-global-disease-burden-2026/",
+      "createdAt": "2026-12-25T23:15:02.309Z"
+    },
+    {
+      "id": 128,
+      "title": "Most materials breakthroughs may start with an old compound",
+      "hook": "The common route is not always inventing something new, but recognising what an existing material can do.",
+      "body": "Functional materials—the kinds used in semiconductors, catalysts, photovoltaics and batteries—do not always arrive on schedule, and the advancement that changes how we live may come decades after a material is first made. Cheetham, Wudl and Seshadri examined how synthetic discoveries led to later breakthroughs, tracking both why materials were first synthesized and when their usefulness was recognized. They identified three pathways. The less common ones are design guided by earlier work and serendipitous discovery, exemplified by the buckyball and Teflon. The most common route, they argue, begins with an existing compound rather than a newly invented one.",
+      "whyItMatters": "Revisiting known compounds with new questions may be as important to future technology as searching for entirely new materials.",
+      "takeaway": "A breakthrough material may already exist before anyone knows what it is for.",
+      "category": "science",
+      "sourceName": "www.materials.ucsb.edu",
+      "sourceUrl": "https://www.materials.ucsb.edu/news/next-breakthrough-material-being-created-now",
+      "createdAt": "2026-12-25T23:15:02.309Z"
     }
   ]
 }
