@@ -246,3 +246,7 @@
 
 /* Inner card text must scroll under the finger, not feed the deck swipe */
 .flash-back-scroll,.flash-front-main{touch-action:pan-y;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+
+/* Compact one-line action row on card backs */
+.flash-actions{flex-wrap:nowrap;gap:6px;padding-top:9px}
+.flash-actions .flash-btn{flex:1 1 0;min-width:0;min-height:38px;padding:7px 6px;font-size:.85rem;white-space:nowrap}
