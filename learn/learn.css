@@ -214,3 +214,32 @@
 @keyframes flash-shine{0%,55%{transform:translateX(-75%)}85%,100%{transform:translateX(75%)}}
 @media (max-width:430px){.flash-brand{font-size:16px}.flash-streak{font-size:11px}.flash-topbar{padding-left:12px;padding-right:12px}}
 @media (prefers-reduced-motion:reduce){.flash-inner,.flash-card,.flash-option,.flash-btn,.flash-progress-fill{transition:none}.flash-card.pressing{transform:none}.flash-card.rare .flash-face::before{animation:none;transform:none;opacity:.35}.flash-verdict.show{animation:none}}
+
+/* Fit-to-card compaction: everything visible, no clipped question/options */
+.flash-face{padding:clamp(16px,4vw,28px)}
+.flash-meta{flex-wrap:nowrap}
+.flash-meta .label{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flash-rare-badge{font-size:10px;padding:3px 8px}
+.flash-set-chip{margin-top:7px;font-size:10px;padding:3px 9px}
+.flash-front-main{justify-content:safe center;scrollbar-width:none;padding:8px 0}
+.flash-front-main::-webkit-scrollbar,.flash-back-scroll::-webkit-scrollbar{display:none}
+.flash-back-scroll{scrollbar-width:none}
+.flash-front-main h2{font-size:clamp(1.25rem,5vw,1.8rem);margin-bottom:9px}
+.flash-teaser{margin-bottom:13px;line-height:1.42}
+.flash-guess-label{margin-bottom:6px}
+.flash-options{gap:7px}
+.flash-option{min-height:44px;padding:9px 13px}
+.flash-front-foot{padding-top:9px}
+.flash-next{margin-bottom:7px}
+@media (max-height:820px){
+  .flash-topbar{padding-top:7px;padding-bottom:6px}
+  .flash-progress-wrap{margin-top:6px}
+  .flash-slide{padding:8px}
+  .flash-face{padding:15px 17px}
+  .flash-front-main h2{font-size:clamp(1.15rem,4.8vw,1.55rem)}
+  .flash-teaser{font-size:.95rem;margin-bottom:10px}
+  .flash-option{min-height:42px;padding:8px 12px}
+  .flash-face.back h3{font-size:1.2rem;margin:7px 0 6px}
+  .flash-back-scroll{line-height:1.5}
+  .flash-btn{min-height:42px}
+}
